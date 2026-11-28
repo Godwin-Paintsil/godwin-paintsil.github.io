@@ -76,8 +76,16 @@ Critical disability studies shows how often music education assumes a "normate" 
 - Paintsil, G. (2026). Double closure and critical openness in music education: Rethinking musical creativity and tradition. *Education and Learning, 2*(2), 80–89. <https://doi.org/10.58920/edu0202789>
 ## Conference presentations
 
+::: {.grid}
+::: {.g-col-12 .g-col-md-8}
 - Paintsil, G. (2026, July). *Music curriculum reform without rupture: The persistence of colonial epistemic authority in music education* [Paper presentation]. International Society for Music Education World Conference, Montreal, Canada.
 - Paintsil, G. (2026, July). *Reflexive narratives of music educators navigating transnational graduate study* [Paper presentation]. International Society for Music Education World Conference, Montreal, Canada.
+:::
+::: {.g-col-12 .g-col-md-4}
+![Presenting at ISME 2026, Montreal](images/gallery/isme-2026-1.jpg){.lightbox group="isme" fig-alt="Godwin presenting at a podium marked ISME Montreal 2026, with slides on the screen behind"}
+:::
+:::
+
 - Paintsil, G. (2025, September). *Creativity and tradition in the music classroom* [Poster presentation]. Big Ten Academic Alliance Music Education Conference, Michigan State University, East Lansing, MI.
 - Paintsil, G. (2025, May). *Integrating playground experiences: Engaging children through playground music-making in Ghanaian culture* [Poster presentation]. Mountain Lake Colloquium, Pembroke, VA.
 - Paintsil, G. (2025, May). *Music-making for youth in conflict with the law: Successful and not so successful activities at the Linn County Juvenile Detention Center in Iowa, USA* [Paper presentation]. Mountain Lake Colloquium, Pembroke, VA.
@@ -87,6 +95,10 @@ Critical disability studies shows how often music education assumes a "normate" 
 ## In the classroom and beyond
 
 ::: {layout-ncol=3}
+![Presenting a paper at the ISME 2026 World Conference, Montreal](images/gallery/isme-2026-1.jpg){.lightbox group="gallery" fig-alt="Godwin presenting at a podium marked ISME Montreal 2026, with slides on the screen behind"}
+
+![At the podium, ISME 2026, Montreal](images/gallery/isme-2026-2.jpg){.lightbox group="gallery" fig-alt="Godwin reading from notes at an ISME Montreal 2026 podium"}
+
 ![Leading a group singing session](images/gallery/photo-0138.jpg){.lightbox group="gallery" fig-alt="Godwin standing and gesturing while leading a seated group in singing"}
 
 ![Teaching with drums and percussion](images/gallery/photo-9527.jpg){.lightbox group="gallery" fig-alt="Godwin seated with a djembe and cajón, teaching a circle of students holding shakers"}
