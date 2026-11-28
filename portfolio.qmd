@@ -49,11 +49,25 @@ Critical disability studies shows how often music education assumes a "normate" 
 - **M.A., Music Education**, University of Toronto, 2024
 - **B.A., Music Education**, University of Education, Winneba, Ghana, 2019
 
-## Teaching experience
+## Courses taught
 
-- **Course Instructor**, University of Iowa, Fall 2026. EDTL 3120: Music Methods and Materials for the Classroom Teacher ([course description](courses.qmd#edtl-3120)).
-- **University of Toronto**: taught in Principles and Practice of Music Education for Children I.
-- **Ghanaian secondary schools**: music teacher.
+### University of Iowa
+
+- **EDTL 3120: Methods and Materials for the Classroom Teacher**, Instructor of Record, Fall 2024–Present. Designed and taught the course independently, including textbook selection, syllabus design, assignments, assessment, and final grades. ([Course description](courses.qmd#edtl-3120))
+- **EDTL 2630: Introduction to Psychology of Music**, Instructor of Record, Fall 2026–Present. Managed all aspects of course delivery, including student communication, assessment, grading, and final grade submission; recorded the course introduction video.
+
+### University of Toronto
+
+- **EMU370Y1: Principles and Practice of Music Education for Children 1**, Graduate Teaching Assistant, 2023–2024.
+
+### Secondary school teaching, Ghana
+
+- **Mozano College of Music Senior High School**, Secondary music, Grades 10–12, 2021–2023.
+- **Assin Manso Senior High School**, Secondary music, Grades 10–12, 2019–2020.
+
+## Research experience
+
+- **Design Researcher**, Innovation Hub, University of Toronto, 2024. Developed data analysis and coding skills toward shaping policies that promote diversity and inclusion. ([Team profile](https://blogs.studentlife.utoronto.ca/innovationhub/meet-the-summer-2024-team/))
 
 ## Publications
 

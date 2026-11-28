@@ -8,7 +8,7 @@ description: "Course descriptions for university, professional development, and 
 Each course below can be offered as a semester course, a short professional development series, or a workshop. Contact me to discuss adapting a course for your program.
 
 ## EDTL 3120: Music Methods and Materials for the Classroom Teacher {#edtl-3120}
-**Level:** Undergraduate (teacher education) · **Taught:** University of Iowa, Fall 2026 · **Draws on:** [Module 2](modules/02-tradition-and-creativity.qmd), [Module 4](modules/04-music-literacies.qmd)
+**Level:** Undergraduate (teacher education) · **Taught:** University of Iowa, Fall 2024–present (Instructor of Record) · **Draws on:** [Module 2](modules/02-tradition-and-creativity.qmd), [Module 4](modules/04-music-literacies.qmd)
 
 A highly experiential course that prepares future elementary classroom teachers to bring music-making, listening, singing and movement into their classrooms, and to integrate music across social studies, math, science, English/language arts, physical education and social skills, within an anti-racist framework.
 
