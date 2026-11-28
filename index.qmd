@@ -1,0 +1,56 @@
+---
+title: "Open Music Education"
+subtitle: "Theory and practice for teaching and learning music-making"
+toc: false
+page-layout: full
+listing:
+  id: recent-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title, description]
+---
+
+::: {.hero}
+Open, free teaching and learning materials for **preservice and inservice music teachers**. Each module pairs a body of theory with classroom practice: short summaries of key scholars, activities you can try with students or colleagues, and questions for discussion.
+
+Everything here is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it, remix it, and teach with it.
+:::
+
+## Modules
+
+::: {.module-grid}
+
+::: {.module-card}
+### [1. Curriculum as Political Text](modules/01-curriculum-political-text.qmd)
+Whose music counts as school knowledge, and who decides? Apple, Popkewitz, Pinar, Bernstein, Giroux, Burns and others.
+:::
+
+::: {.module-card}
+### [2. Tradition and Creativity](modules/02-tradition-and-creativity.qmd)
+Towards an open music education: Allsup's remix, culturally sustaining pedagogies, Muhammad's genius and joy, Freire, and Vygotsky on play.
+:::
+
+::: {.module-card}
+### [3. Disability and Inclusive Music-Making](modules/03-disability-inclusion.qmd)
+Critical disability studies, Universal Design for Learning, and what music teachers need to know about IDEA, IEPs and 504 plans.
+:::
+
+::: {.module-card}
+### [4. Music Literacies](modules/04-music-literacies.qmd)
+Reading and writing music as multimodal design, through the New London Group's multiliteracies and critical literacy.
+:::
+
+:::
+
+## Latest from the blog
+
+Reflections, video takes, and teaching clips. [See all posts →](blog/index.qmd)
+
+::: {#recent-posts}
+:::
+
+## About this site
+
+This site is built and maintained by **[Your Name]**, music educator and teacher educator. See my [portfolio](portfolio.qmd) and the [courses I teach](courses.qmd).

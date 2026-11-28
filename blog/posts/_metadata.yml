@@ -1,0 +1,3 @@
+# Settings shared by every blog post
+title-block-banner: true
+toc: false

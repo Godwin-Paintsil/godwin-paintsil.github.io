@@ -1,0 +1,137 @@
+---
+title: "Module 2: Towards an Open Music Education"
+subtitle: "Tradition and creativity"
+description: "Allsup's open philosophy, culturally sustaining pedagogies, Muhammad's genius and joy, Freire's problem-posing education, and Vygotsky on play."
+categories: [creativity, culturally sustaining pedagogy, critical pedagogy, play]
+---
+
+## Overview
+
+Music teachers often feel caught between two loyalties. One is to **tradition**: repertoire, technique and practices handed down with care. The other is to **creativity**: students composing, improvising, remixing and bringing their own musical lives into school. This module argues that the choice is a false one. Traditions are themselves living and remixed, and creativity always draws on what came before.
+
+The thinkers in this module help us imagine an *open* music education: one where traditions are studied, questioned and transformed, where students' cultures are sustained rather than replaced, and where play, joy and dialogue are part of serious learning.
+
+### Guiding questions
+
+- What does it mean to teach a tradition *openly* rather than as a closed, finished thing?
+- How can school music sustain, and not just "respect," the musical cultures of students and communities?
+- What role do play, joy and dialogue have in rigorous music learning?
+- How can teachers share authority with students without abandoning expertise?
+
+### Learning outcomes
+
+By the end of this module, participants will be able to:
+
+1. Describe Allsup's idea of an open philosophy of music education and the role of remix in it.
+2. Distinguish culturally sustaining pedagogy from earlier "relevant" and "responsive" approaches.
+3. Apply Muhammad's five pursuits to plan a music lesson.
+4. Contrast "banking" and "problem-posing" models of music teaching.
+5. Explain how Vygotsky's account of play can inform music-making activities.
+
+## Key ideas and thinkers
+
+### Randall Everett Allsup: remixing the classroom
+
+In *Remixing the Classroom: Toward an Open Philosophy of Music Education* (2016), Allsup questions the master–apprentice model that dominates much music teaching, where the teacher holds a closed body of knowledge and students reproduce it. He proposes an **open philosophy** of music education in which works, genres and traditions are treated as open to interpretation, conversation and change.
+
+The **remix** serves as both metaphor and practice. A remix takes existing material seriously enough to transform it. In an open classroom, students and teachers study traditions *and* ask what they could become; the teacher's expertise matters, but it is offered in dialogue rather than handed down as finished truth. Allsup's broader project connects music education to democratic life, drawing on philosophers such as Dewey and Greene.
+
+**For music teachers:** What would it look like to teach a canonic piece as something to be studied, arranged, sampled and argued with, rather than only reproduced?
+
+### Django Paris and H. Samy Alim: culturally sustaining pedagogies
+
+Django Paris (2012) proposed **culturally sustaining pedagogy (CSP)** as a needed change in stance from earlier "culturally relevant" and "culturally responsive" approaches. He argued that schools should not only connect to students' cultures as a bridge to dominant norms, but should actively **sustain** the languages, literacies and cultural practices of communities, as part of a pluralist democracy.
+
+With H. Samy Alim, Paris extended this work in a 2014 article and in the edited volume *Culturally Sustaining Pedagogies* (2017). They emphasise that youth and community cultures are dynamic and evolving, not fixed heritage; that CSP must be critical of practices within any culture that cause harm; and that the purpose is to resist assimilation into a single White, middle-class norm of schooling.
+
+**For music teachers:** Is your program a *bridge* from students' music to "real" school music, or does it sustain students' musical practices as valuable in themselves? Note that "sustaining" may mean learning from community musicians, not only adding repertoire.
+
+### Gholdy Muhammad: cultivating genius and unearthing joy
+
+In *Cultivating Genius* (2020), Gholdy Muhammad draws on the history of 19th-century Black literary societies to build the **Historically Responsive Literacy** framework (later broadened as Culturally and Historically Responsive Education). She argues that students already have genius, and that teaching should be built around four pursuits:
+
+1. **Identity:** helping students learn about themselves and others.
+2. **Skills:** developing proficiencies in the content area.
+3. **Intellect:** building knowledge and understanding about the world.
+4. **Criticality:** understanding power, equity and oppression, and working toward justice.
+
+In *Unearthing Joy* (2023), Muhammad adds a fifth pursuit, **joy**, arguing that joy is not a reward for learning but part of what learning is for, especially for students whose joy has been denied by schooling.
+
+**For music teachers:** Muhammad's framework travels well into music. A single lesson can build a musical skill, extend knowledge about a musical practice, invite identity work, ask a critical question, and create space for joy.
+
+### Paulo Freire: problem-posing education
+
+In *Pedagogy of the Oppressed* (1970), Freire critiques what he calls the **banking concept** of education, in which teachers deposit knowledge into passive students. In its place he proposes **problem-posing education**, built on **dialogue**, where teachers and students investigate real problems together and both learn. Through this process people develop **conscientização** (critical consciousness): the ability to read their world and act to change it. Freire also insisted on **praxis**, the cycle of reflection and action.
+
+**For music teachers:** Much music teaching follows a banking pattern: the conductor decides, the ensemble executes. Problem-posing music teaching asks real questions together: *How should this phrase go, and why? What does this song say about our community? What music does our school need?*
+
+### Lev Vygotsky: play and the zone of proximal development
+
+Vygotsky's writing on play (see *Mind in Society*, 1978, chapter 7; and his essay on play, published in English in 1967) argues that play is a leading source of development in early childhood. In play, children create an **imaginary situation** that has its own **rules**. Because of this, children in play often act beyond their everyday abilities: play creates its own **zone of proximal development**. Vygotsky also emphasised that learning is social and mediated by tools, signs and more experienced others.
+
+**For music teachers:** Musical games, pretend performances, improvisation within rules, and "let's try it as if…" moments are not breaks from learning. They are where children (and adults) can stretch beyond what they can already do alone.
+
+### Bringing the ideas together
+
+| Thinker | Core move | What it opens in music teaching |
+|---|---|---|
+| Allsup | Treat traditions as open, remixable | Arranging, sampling, reinterpreting the canon |
+| Paris & Alim | Sustain, don't replace, students' cultures | Community musicians, student-led repertoire, multilingual song |
+| Muhammad | Teach for identity, skills, intellect, criticality, joy | Multi-purpose lesson design |
+| Freire | Replace banking with dialogue and problem-posing | Shared musical decisions, critical listening |
+| Vygotsky | Play as development; learning as social | Games, improvisation, peer scaffolding |
+
+## Into practice
+
+::: {.activity}
+### Activity 2.1: Remix a tradition
+In small groups, choose a piece from a tradition you teach (a folk song, a chorale, a band standard, a jazz tune). Study it closely: its history, structure and meaning. Then create a remix that changes at least two elements (genre, instrumentation, groove, text, form, technology). Present both the original and remix, and explain what the remix *says about* the original.
+:::
+
+::: {.activity}
+### Activity 2.2: Musical community mapping (culturally sustaining)
+Students (or teachers) map the music in their homes, neighbourhoods, places of worship, online spaces and friendships. Collect songs, artists, instruments, and people who make music. Then ask: which of these practices appear in school music? Invite one community musician to teach a session, with the class as learners.
+:::
+
+::: {.activity}
+### Activity 2.3: Five-pursuit lesson plan
+Rewrite a music lesson so that it includes a goal for each of Muhammad's five pursuits. Example frame:
+
+- **Identity:** Students will… (e.g., share a song that represents a part of who they are)
+- **Skills:** Students will… (e.g., accompany a song using I–IV–V chords)
+- **Intellect:** Students will learn… (e.g., the history of a genre)
+- **Criticality:** Students will examine… (e.g., who profits from the music industry)
+- **Joy:** Students will experience… (e.g., performing for and with each other)
+:::
+
+::: {.activity}
+### Activity 2.4: From banking to problem-posing rehearsal
+Take a rehearsal plan and identify every decision the teacher makes. Choose three to turn into genuine questions for the ensemble (e.g., tempo, dynamics, interpretation, programme order). Facilitate the discussion, try student ideas, and reflect on what changed.
+:::
+
+::: {.activity}
+### Activity 2.5: Rule-based musical play
+Design a musical game with a clear imaginary situation and rules (e.g., "we are a city waking up," using only three pitches, or call-and-response where each answer must change one element). Observe what students do in the game that they cannot yet do outside it.
+:::
+
+## Discussion questions
+
+1. Allsup suggests that traditions are open. Are there traditions, or moments, where openness could be disrespectful? How would you decide?
+2. What is the difference between including a student's music once and sustaining it over time?
+3. Paris and Alim argue CSP should also be critical of harmful practices within cultures. How might this apply to musical genres students love?
+4. Which of Muhammad's five pursuits is most often missing from music classrooms? Why?
+5. Where does banking education show up in music teaching? Is any of it necessary?
+6. How could Vygotsky's ideas about play inform secondary or adult music learning, not only early childhood?
+7. What would need to change in your school for an open music education to be possible?
+
+## References and further reading
+
+- Allsup, R. E. (2016). *Remixing the classroom: Toward an open philosophy of music education*. Indiana University Press.
+- Freire, P. (2000). *Pedagogy of the oppressed* (30th anniversary ed., M. B. Ramos, Trans.). Continuum. (Original work published 1970)
+- Muhammad, G. (2020). *Cultivating genius: An equity framework for culturally and historically responsive literacy*. Scholastic.
+- Muhammad, G. (2023). *Unearthing joy: A guide to culturally and historically responsive teaching and learning*. Scholastic.
+- Paris, D. (2012). Culturally sustaining pedagogy: A needed change in stance, terminology, and practice. *Educational Researcher, 41*(3), 93–97.
+- Paris, D., & Alim, H. S. (2014). What are we seeking to sustain through culturally sustaining pedagogy? A loving critique forward. *Harvard Educational Review, 84*(1), 85–100.
+- Paris, D., & Alim, H. S. (Eds.). (2017). *Culturally sustaining pedagogies: Teaching and learning for justice in a changing world*. Teachers College Press.
+- Vygotsky, L. S. (1967). Play and its role in the mental development of the child. *Soviet Psychology, 5*(3), 6–18. (Original lecture 1933)
+- Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes* (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.

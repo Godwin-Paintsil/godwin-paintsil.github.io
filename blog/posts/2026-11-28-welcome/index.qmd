@@ -1,0 +1,19 @@
+---
+title: "Welcome: why an open music education?"
+description: "What this site is for, and how you can use it."
+author: "[Your Name]"
+date: "2026-11-28"
+categories: [news, reflection]
+image: banner.svg
+---
+
+Welcome! This site gathers open teaching and learning materials for preservice and inservice music teachers. It is organised around four modules:
+
+1. [Curriculum as a political text](../../../modules/01-curriculum-political-text.qmd)
+2. [Tradition and creativity](../../../modules/02-tradition-and-creativity.qmd)
+3. [Disability and inclusive music-making](../../../modules/03-disability-inclusion.qmd)
+4. [Music literacies](../../../modules/04-music-literacies.qmd)
+
+Everything here is free to use and adapt under a Creative Commons Attribution licence. If you teach with these materials, I would love to hear how it went.
+
+<!-- EDIT ME: Rewrite this post in your own voice, or delete this folder. -->

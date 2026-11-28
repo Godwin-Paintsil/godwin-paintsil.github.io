@@ -1,0 +1,119 @@
+---
+title: "Module 4: Music Literacies"
+subtitle: "Multiliteracies, critical literacy and music-making"
+description: "Rethinking music literacy through the New London Group's pedagogy of multiliteracies and critical literacy."
+categories: [literacy, multiliteracies, critical literacy, notation]
+---
+
+## Overview
+
+In many schools, "music literacy" means one thing: reading and writing Western staff notation. That skill is valuable. But musicians across the world learn, remember, create and share music through many other systems: by ear, through oral and aural traditions, through tablature, chord charts, lead sheets, solfège hand signs, drum syllables, DAW piano rolls, waveforms, dance and video.
+
+This module draws on the **New London Group**'s *pedagogy of multiliteracies* and on **critical literacy** to ask a broader question: *What does it mean to be a literate music-maker today, and who gets to decide?*
+
+### Guiding questions
+
+- What counts as "reading" and "writing" music, and why has staff notation become the default?
+- How do musicians make meaning across sound, image, gesture, space and text?
+- How can music literacy instruction draw on the literacies students already have?
+- How can students learn to read musical texts critically, for their messages about power and identity?
+
+### Learning outcomes
+
+By the end of this module, participants will be able to:
+
+1. Explain the core ideas of the pedagogy of multiliteracies, including *design* and *multimodality*.
+2. Apply the four components of multiliteracies pedagogy to plan music literacy instruction.
+3. Use critical literacy questions to analyse a musical text (song, video, score, playlist).
+4. Design a music literacy activity that values multiple notations and ways of knowing.
+
+## Key ideas and thinkers
+
+### The New London Group: a pedagogy of multiliteracies
+
+In 1994, ten scholars met in New London, New Hampshire, and published "A Pedagogy of Multiliteracies: Designing Social Futures" (New London Group, 1996). They argued that literacy teaching needed to respond to two changes: the growing **multiplicity of communication channels and media**, and increasing **cultural and linguistic diversity**. The prefix *multi-* points to both.
+
+**Design.** The group described meaning-making as *design*, with three parts:
+
+- **Available Designs:** the resources for meaning that already exist (genres, conventions, styles, notations, grooves, forms).
+- **Designing:** the work of drawing on those resources to make something new.
+- **The Redesigned:** the new meaning produced, which then becomes an available design for others.
+
+This maps closely onto how music works: every musician draws on available designs (scales, idioms, songs) and, in playing, composing or remixing, produces something redesigned.
+
+**Modes of meaning.** The group named linguistic, visual, audio, gestural and spatial modes, and **multimodal** meaning that combines them. A music video, a live concert, a TikTok cover, and a conductor's gesture are all multimodal texts.
+
+**Four components of pedagogy:**
+
+| Component | What it means | In music |
+|---|---|---|
+| **Situated Practice** | Immersion in meaningful practice, drawing on learners' experiences | Learning songs by ear in a jam, singing community repertoire |
+| **Overt Instruction** | Explicit teaching of concepts and metalanguage | Naming rhythm patterns, chord functions, form; teaching notation systems |
+| **Critical Framing** | Stepping back to interpret social and cultural context, purposes and power | Asking who made this music, for whom, and whose story it tells |
+| **Transformed Practice** | Applying and transforming learning in new contexts | Composing, arranging, remixing, performing for real audiences |
+
+Later, Cope and Kalantzis (2009) recast these as **knowledge processes**: *experiencing*, *conceptualising*, *analysing* and *applying*, which can be sequenced flexibly.
+
+### Critical literacy
+
+Critical literacy asks readers to examine how texts position people and serve interests.
+
+- **Freire and Macedo**, in *Literacy: Reading the Word and the World* (1987), argue that reading the word is always tied to reading the world: literacy is about understanding and changing social conditions, not only decoding.
+- **Luke and Freebody**'s **four resources model** (e.g., 1999) describes four roles a literate person takes: **code breaker** (decoding), **meaning maker** (comprehending), **text user** (using texts for real purposes), and **text analyst** (critically analysing how texts position readers).
+- **Hilary Janks**, in *Literacy and Power* (2010), offers an interdependent model in which **power, access, diversity and design** must be held together. For example, giving students *access* to dominant forms while also valuing *diversity* and helping them *redesign*.
+
+### Bringing it to music
+
+| Four resources role | Music literacy example |
+|---|---|
+| Code breaker | Reading rhythms, decoding tablature, recognising chord symbols |
+| Meaning maker | Interpreting a phrase, hearing form and mood, understanding lyrics |
+| Text user | Using a lead sheet in a band, a chart in a recording session, a score in a choir |
+| Text analyst | Asking whose music is notated and whose is not; how a music video represents gender or race |
+
+Two cautions follow:
+
+1. **Access matters.** Janks reminds us that denying students access to powerful forms (such as staff notation) can also be a form of exclusion. The goal is *more* literacies, not fewer.
+2. **No single literacy is neutral.** Staff notation captures some musical features (pitch, metre) far better than others (timbre, groove, microtiming, ornamentation). Treating it as the only literacy marginalises musics that are transmitted differently.
+
+## Into practice
+
+::: {.activity}
+### Activity 4.1: Literacy autobiography and inventory
+Participants list every way they have ever learned, remembered, or shared music: by ear, from a teacher's voice, from YouTube, through tabs, staff notation, chord charts, apps, games. Make a class chart. Which of these are taught and assessed in school? Which are invisible?
+:::
+
+::: {.activity}
+### Activity 4.2: One song, many notations
+Choose a short song. In groups, represent it in at least four systems: staff notation, a chord chart or lead sheet, an iconic or graphic score, solfège or rhythm syllables, a DAW piano roll, or a video of gesture. Discuss what each system shows, hides and assumes. *(Available Designs → Designing → The Redesigned)*
+:::
+
+::: {.activity}
+### Activity 4.3: Critical framing of a music video
+Watch a music video and analyse it as a multimodal text. Use the four resources roles: What are the musical "codes"? What does it mean? How is it used (by artists, fans, industry)? Whose interests does it serve and whom does it leave out? Then redesign one element and explain the change.
+:::
+
+::: {.activity}
+### Activity 4.4: A multiliteracies unit plan
+Plan a short unit that moves through all four components (or knowledge processes): situated practice (learn something by ear), overt instruction (teach a notation and concept explicitly), critical framing (examine context and power), and transformed practice (create, arrange, or remix for an audience). Note where students' existing literacies are used.
+:::
+
+## Discussion questions
+
+1. Why do you think staff notation became synonymous with "music literacy" in schools? Who benefits?
+2. Is someone who plays complex music entirely by ear "musically literate"? Why or why not?
+3. How can teachers give students access to dominant forms of notation without treating other literacies as lesser?
+4. Which of the four components of multiliteracies pedagogy is most common in music classrooms? Which is least common?
+5. What does "critical framing" look like with young children?
+6. How do digital tools (DAWs, apps, social media) change what musical literacy means?
+7. How might music literacy connect with literacy work in other subjects in your school?
+
+## References and further reading
+
+- Cope, B., & Kalantzis, M. (2009). "Multiliteracies": New literacies, new learning. *Pedagogies: An International Journal, 4*(3), 164–195.
+- Cope, B., & Kalantzis, M. (Eds.). (2000). *Multiliteracies: Literacy learning and the design of social futures*. Routledge.
+- Freire, P., & Macedo, D. (1987). *Literacy: Reading the word and the world*. Bergin & Garvey.
+- Janks, H. (2010). *Literacy and power*. Routledge.
+- Kress, G. (2010). *Multimodality: A social semiotic approach to contemporary communication*. Routledge.
+- Luke, A., & Freebody, P. (1999). Further notes on the four resources model. *Reading Online*.
+- New London Group. (1996). A pedagogy of multiliteracies: Designing social futures. *Harvard Educational Review, 66*(1), 60–92.

@@ -1,0 +1,25 @@
+---
+title: "Teaching and Learning Modules"
+description: "Four open modules connecting theory and practice in music education."
+toc: false
+---
+
+Each module follows the same shape so you can teach from it, adapt it, or assign it:
+
+1. **Overview and guiding questions**
+2. **Key ideas**, with short summaries of the scholars the module draws on
+3. **Into practice**, with activities for methods courses, professional development, or K–12 classrooms
+4. **Discussion questions**
+5. **References and further reading**
+
+| Module | Core question | Key thinkers |
+|---|---|---|
+| [1. Curriculum as Political Text](01-curriculum-political-text.qmd) | Whose knowledge becomes the music curriculum? | Apple, Popkewitz, Pinar, Bernstein, Giroux, Burns, González-Ben |
+| [2. Tradition and Creativity](02-tradition-and-creativity.qmd) | How can music classrooms honour tradition while opening space for students to create? | Allsup, Paris & Alim, Muhammad, Freire, Vygotsky |
+| [3. Disability and Inclusive Music-Making](03-disability-inclusion.qmd) | What changes when we treat disability as a matter of design and justice, not deficit? | Critical disability studies, UDL (CAST), IDEA |
+| [4. Music Literacies](04-music-literacies.qmd) | What does it mean to be "literate" in music today? | New London Group, Freire & Macedo, Luke & Freebody, Janks |
+
+::: {.callout-tip}
+## Adding a new module
+Copy `modules/_module-template.qmd`, rename it (for example `05-assessment.qmd`), fill it in, and add a line for it in `_quarto.yml` under **Modules**. The editing guide (`README.md` in the site folder) walks through it step by step.
+:::

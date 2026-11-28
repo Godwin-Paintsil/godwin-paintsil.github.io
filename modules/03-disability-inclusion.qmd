@@ -1,0 +1,151 @@
+---
+title: "Module 3: Disability and Inclusive Music-Making"
+subtitle: "Access, design and justice in the music classroom"
+description: "Critical disability studies, Universal Design for Learning, and what music teachers need to know about IDEA, IEPs and Section 504."
+categories: [disability, inclusion, UDL, special education law]
+---
+
+## Overview
+
+Disabled students have always been part of music classrooms, though they have not always been welcomed, planned for, or seen as musicians. This module brings together three things music teachers need: a **critical lens** for thinking about disability (critical disability studies), a **design framework** for planning access from the start (Universal Design for Learning), and a **working knowledge of the law** that protects disabled students' education in the United States (IDEA, IEPs, Section 504 and the ADA).
+
+The central shift is from asking *"What is wrong with this student, and how do I fix it?"* to asking *"What in my classroom, materials and expectations creates barriers, and how do we redesign together?"*
+
+### Guiding questions
+
+- How do our ideas of "musicality" and "talent" include or exclude disabled people?
+- What is the difference between a medical model and a social model of disability, and why does it matter for teaching?
+- How can music lessons be designed for access from the start, rather than adapted afterward?
+- What are my legal responsibilities as a music teacher toward students with IEPs or 504 plans?
+
+### Learning outcomes
+
+By the end of this module, participants will be able to:
+
+1. Contrast medical, social and critical/political understandings of disability.
+2. Use the three UDL principles to plan a music lesson with multiple pathways.
+3. Explain the main provisions of IDEA, the role of the IEP, and how 504 plans differ.
+4. Locate and use information from a student's IEP or 504 plan to plan music instruction.
+5. Recognise ableist assumptions in music education practices and materials.
+
+## Key ideas and thinkers
+
+### From the medical model to the social model
+
+- The **medical model** locates disability in an individual's body or mind, as a deficit to be diagnosed and fixed.
+- The **social model**, developed by disabled activists and scholars in the UK and associated with Michael Oliver (1990), distinguishes *impairment* from *disability*. Disability is produced by barriers in society: inaccessible buildings, rigid expectations, and attitudes.
+
+The social model changed disability politics, and it remains a powerful teaching tool: when a student cannot access a lesson, look first at the design of the lesson.
+
+### Critical disability studies
+
+Critical disability studies builds on and also questions the social model. Scholars in this field treat disability as a **political, cultural and historical category**, like race or gender, and examine how ideas of "normal" bodies and minds are produced.
+
+- **Simi Linton**, in *Claiming Disability* (1998), argues for disability studies as an academic field and for disability as an identity and culture, not only a problem.
+- **Rosemarie Garland-Thomson**, in *Extraordinary Bodies* (1997), analyses how cultures represent disabled bodies, and coins the term *normate* for the unmarked "normal" figure against which others are measured.
+- **Alison Kafer**, in *Feminist, Queer, Crip* (2013), proposes a **political/relational model** of disability and questions narratives that imagine better futures as futures without disabled people.
+- **DisCrit** (Annamma, Connor & Ferri, 2013) brings critical race theory and disability studies together to show how racism and ableism work together in schools, for example in the over-representation of students of colour in special education.
+- **Disability justice**, articulated by activists including the collective Sins Invalid, centres disabled people who are also multiply marginalised and emphasises interdependence and collective access.
+
+### Disability and music
+
+- **Joseph N. Straus**, in *Extraordinary Measures: Disability in Music* (2011), examines how disability is represented in music and music theory, and how disabled people make and hear music.
+- **Alex Lubet**, in *Music, Disability, and Society* (2011), examines how social contexts shape whether disabled people are able to be musicians.
+- Practitioner texts such as **Hammel and Hourigan**'s *Teaching Music to Students with Special Needs: A Label-Free Approach* (2017) and **Adamek and Darrow**'s *Music in Special Education* (2018) give practical guidance for planning, adapting and collaborating.
+
+**For music teachers:** Notice how "musicality" is often defined by particular bodies: sitting still, reading standard notation quickly, singing in tune, playing a standard instrument with two hands. Who does that definition leave out, and what music do they make anyway?
+
+### Universal Design for Learning (UDL)
+
+UDL, developed by **CAST**, applies the architectural idea of universal design to learning: design environments that are usable by the widest range of people from the start, rather than retrofitting. The UDL Guidelines (version 3.0, 2024) are organised around three principles:
+
+| Principle | The "why / what / how" | In a music classroom, offer multiple ways to… |
+|---|---|---|
+| **Engagement** | The *why* of learning | connect to the music, choose repertoire and roles, sustain effort, self-regulate (e.g., choice of part, solo/group options, movement breaks) |
+| **Representation** | The *what* of learning | perceive and understand music (e.g., hearing, seeing notation, colour or iconic scores, video, tactile and kinaesthetic models, lyrics in multiple languages) |
+| **Action & Expression** | The *how* of learning | make and show music (e.g., voice, adapted instruments, apps and switches, conducting, composing, choosing how to demonstrate understanding) |
+
+UDL is not one lesson for everyone. It is planning for **variability** so that more learners can reach the same rich goals.
+
+### The law: IDEA, IEPs, Section 504 and the ADA (United States)
+
+::: {.callout-warning}
+## Not legal advice
+This section is an overview for teacher education. Always follow your district's procedures and consult your special education team.
+:::
+
+**IDEA (Individuals with Disabilities Education Act).** First passed in 1975 as the Education for All Handicapped Children Act and most recently reauthorised in 2004 (20 U.S.C. § 1400 et seq.). IDEA guarantees eligible students:
+
+- **FAPE**, a Free Appropriate Public Education. The U.S. Supreme Court, in *Endrew F. v. Douglas County School District* (2017), held that an IEP must be reasonably calculated to enable a child to make progress appropriate in light of the child's circumstances.
+- Education in the **LRE**, the Least Restrictive Environment: to the maximum extent appropriate, disabled students are educated with non-disabled peers.
+- An **IEP**, Individualized Education Program, developed by a team that includes the parents, at least one general education teacher (if the child is or may be in general education), a special education teacher, a district representative, someone who can interpret evaluation results, and, when appropriate, the student.
+- **Procedural safeguards** for families, including parental participation and the right to dispute decisions.
+
+**What is in an IEP?** Typically: present levels of academic achievement and functional performance; measurable annual goals; how progress will be measured; special education and related services; supplementary aids, **accommodations** and **modifications**; the extent of participation with non-disabled peers; participation in assessments; and, by age 16 (earlier in some states), transition plans.
+
+- An **accommodation** changes *how* a student learns or shows learning (e.g., large-print music, extended time, a peer buddy, a seat near the board).
+- A **modification** changes *what* the student is expected to learn (e.g., playing a simplified part, a different assessment target).
+
+**Your responsibility as a music teacher.** Federal regulations require that a child's IEP be accessible to each general education teacher and service provider responsible for implementing it, and that they be informed of their specific responsibilities and the accommodations, modifications and supports to be provided (34 C.F.R. § 300.323(d)). If you teach a student with an IEP, ask to see the relevant parts and ask how you can contribute.
+
+**Section 504 and the ADA.** Section 504 of the Rehabilitation Act of 1973 and the Americans with Disabilities Act (1990) prohibit discrimination on the basis of disability. A **504 plan** provides accommodations for students who have a disability that substantially limits a major life activity but who may not qualify for, or need, special education under IDEA. These protections also apply to extracurricular activities, including ensembles, trips and performances.
+
+::: {.callout-tip}
+## Outside the U.S.?
+Many countries have related frameworks, for example the UN Convention on the Rights of Persons with Disabilities (2006), which recognises the right to inclusive education (Article 24). Add your local policy here.
+:::
+
+## Into practice
+
+::: {.activity}
+### Activity 3.1: Barrier audit
+Walk through your music room, a lesson plan, and a concert as if you were a student with a different body or mind (e.g., a wheelchair user, a Deaf student, a blind student, an autistic student sensitive to sound, a student with limited fine motor control). List every barrier. Then sort them: which come from the student's impairment, and which come from design choices you could change?
+:::
+
+::: {.activity}
+### Activity 3.2: UDL lesson redesign
+Take a lesson you teach and fill a UDL planning grid: for **engagement**, **representation** and **action & expression**, list at least three options. Keep the learning goal rich and the same for all; vary the pathways. Share and borrow ideas across the group.
+:::
+
+::: {.activity}
+### Activity 3.3: Reading an IEP (practice case)
+Using an anonymised or fictional IEP (never share real student records outside the IEP team), identify: the student's strengths; goals that could be supported in music; required accommodations; and any behaviour or communication plan. Write a one-page "music access plan" that you could share with the special education teacher for feedback.
+:::
+
+::: {.activity}
+### Activity 3.4: Disability, representation and repertoire
+Research a disabled musician (e.g., composers, performers and community musicians across genres). Examine how their disability is represented in media and in music education materials. Does the story focus on overcoming, on inspiration, or on their music? Plan how you would introduce them to students.
+:::
+
+::: {.activity}
+### Activity 3.5: Adaptive instrument lab
+Explore low-cost and digital adaptations: modified mallets and grips, colour-coded or tactile markings, switch-adapted or touch-screen instruments, apps that map movement to sound. Create a short music-making activity where every participant has a meaningful musical role.
+:::
+
+## Discussion questions
+
+1. How does the social model change the questions you ask when a student "can't" participate?
+2. What ideas of "normal" musicianship are built into your music program, auditions or assessments?
+3. Kafer questions futures imagined without disability. What would a music program look like that imagines disabled students as its future musicians, teachers and leaders?
+4. DisCrit shows how race and disability interact in school. What patterns do you see in who is referred to special education, or who is in your ensembles?
+5. Is UDL enough? What can UDL miss that critical disability studies notices?
+6. What should a music teacher do if they are not invited to IEP meetings or not given access to IEP information?
+7. When is a modification appropriate in an ensemble, and when might it lower expectations?
+
+## References and further reading
+
+- Adamek, M. S., & Darrow, A.-A. (2018). *Music in special education* (3rd ed.). American Music Therapy Association.
+- Annamma, S. A., Connor, D., & Ferri, B. (2013). Dis/ability critical race studies (DisCrit): Theorizing at the intersections of race and dis/ability. *Race Ethnicity and Education, 16*(1), 1–31.
+- CAST. (2024). *Universal Design for Learning Guidelines* (Version 3.0). <https://udlguidelines.cast.org>
+- Endrew F. v. Douglas County School District RE-1, 580 U.S. 386 (2017).
+- Garland-Thomson, R. (1997). *Extraordinary bodies: Figuring physical disability in American culture and literature*. Columbia University Press.
+- Hammel, A. M., & Hourigan, R. M. (2017). *Teaching music to students with special needs: A label-free approach* (2nd ed.). Oxford University Press.
+- Individuals with Disabilities Education Act, 20 U.S.C. § 1400 et seq. (2004).
+- Kafer, A. (2013). *Feminist, queer, crip*. Indiana University Press.
+- Linton, S. (1998). *Claiming disability: Knowledge and identity*. New York University Press.
+- Lubet, A. (2011). *Music, disability, and society*. Temple University Press.
+- Meyer, A., Rose, D. H., & Gordon, D. (2014). *Universal design for learning: Theory and practice*. CAST Professional Publishing.
+- Oliver, M. (1990). *The politics of disablement*. Macmillan.
+- Sins Invalid. (2019). *Skin, tooth, and bone: The basis of movement is our people* (2nd ed.). Sins Invalid.
+- Straus, J. N. (2011). *Extraordinary measures: Disability in music*. Oxford University Press.
+- U.S. Department of Education. Individuals with Disabilities Education Act website. <https://sites.ed.gov/idea/>

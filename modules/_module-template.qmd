@@ -1,0 +1,48 @@
+---
+title: "Module X: [Title]"
+subtitle: "[One-line question this module asks]"
+description: "[Short description shown in search results and link previews]"
+categories: [topic1, topic2]
+---
+
+<!-- Files that start with an underscore are NOT published. Copy this file, rename it without the underscore (e.g. 05-assessment.qmd), and add it to the Modules menu in _quarto.yml. -->
+
+## Overview
+
+[Two or three paragraphs introducing the theme.]
+
+### Guiding questions
+
+- [Question]
+- [Question]
+
+### Learning outcomes
+
+By the end of this module, participants will be able to:
+
+1. [Outcome]
+2. [Outcome]
+
+## Key ideas and thinkers
+
+### [Scholar name]: [their key idea]
+
+[Summary in your own words. Cite the work, e.g. (Author, Year).]
+
+**For music teachers:** [How this idea connects to the classroom.]
+
+## Into practice
+
+::: {.activity}
+### Activity X.1: [Name]
+[Steps, timing, materials.]
+:::
+
+## Discussion questions
+
+1. [Question]
+2. [Question]
+
+## References and further reading
+
+- [Author, A. A. (Year). *Title of book*. Publisher.]

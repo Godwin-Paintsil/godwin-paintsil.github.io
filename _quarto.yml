@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Open Music Education"
+  description: "Open teaching and learning materials for preservice and inservice music teachers."
+  site-url: "https://paintsilgodwin95-glitch.github.io/Music-Ed-Commons/"
+  open-graph: true
+  search: true
+  page-navigation: true
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Modules
+        menu:
+          - text: "All modules"
+            href: modules/index.qmd
+          - text: "1. Curriculum as Political Text"
+            href: modules/01-curriculum-political-text.qmd
+          - text: "2. Tradition and Creativity"
+            href: modules/02-tradition-and-creativity.qmd
+          - text: "3. Disability and Inclusive Music-Making"
+            href: modules/03-disability-inclusion.qmd
+          - text: "4. Music Literacies"
+            href: modules/04-music-literacies.qmd
+      - text: Blog & Videos
+        href: blog/index.qmd
+      - text: Courses
+        href: courses.qmd
+      - text: Portfolio
+        href: portfolio.qmd
+    right:
+      - icon: youtube
+        href: https://www.youtube.com/        # replace with your channel link
+        aria-label: YouTube
+      - icon: envelope
+        href: mailto:you@example.com          # replace with your email
+        aria-label: Email
+  page-footer:
+    left: "Content licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt with attribution. [License](/LICENSE.md)"
+    right: "Built with [Quarto](https://quarto.org)."
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [darkly, theme.scss]
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true

@@ -1,0 +1,49 @@
+---
+title: "Portfolio"
+description: "About me, teaching philosophy, research, and selected work."
+---
+
+<!-- EDIT ME: Replace everything in [square brackets] with your own details. To add a photo, put it in the images/ folder and change the file name below. -->
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+![](images/profile-placeholder.svg){fig-alt="Portrait of [Your Name]" width="100%"}
+:::
+::: {.g-col-12 .g-col-md-8}
+## [Your Name]
+
+[Music educator, teacher educator, and researcher.] [One or two sentences about where you teach and what you care about.]
+
+**Areas:** curriculum theory · creativity and composition · inclusive music education · music literacies
+
+<!-- To link your CV: put cv.pdf in the files/ folder and remove the comment marks around the next line. -->
+<!-- [Download my CV (PDF)](files/cv.pdf) -->
+:::
+:::
+
+## Teaching philosophy
+
+[Write a short statement, 2–4 paragraphs. You might connect to the modules on this site: how you think about curriculum, tradition and creativity, access, and literacy.]
+
+## Education
+
+- [Degree, Institution, Year]
+- [Degree, Institution, Year]
+
+## Teaching experience
+
+- **[Role]**, [School or University], [Years]. [One line on what you taught.]
+- **[Role]**, [School or University], [Years].
+
+## Research and writing
+
+- [Author, A. (Year). Title. *Journal*, volume(issue), pages.]
+- [Conference presentation: Title, Conference, Year.]
+
+## Projects and performances
+
+- **[Project name]** ([Year]). [Short description, link, or embedded video.]
+
+## Contact
+
+[Email or contact form link] · [YouTube channel] · [Other profiles]

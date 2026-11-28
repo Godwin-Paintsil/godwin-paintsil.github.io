@@ -1,0 +1,27 @@
+---
+title: "Video post template"
+description: "Copy this folder to share a YouTube video with your thoughts."
+author: "[Your Name]"
+date: "2026-11-28"
+categories: [video]
+draft: true   # delete this line to publish the post
+---
+
+<!--
+HOW TO EMBED A YOUTUBE VIDEO
+1. On YouTube, click Share and copy the link.
+2. Replace REPLACE_ME in the line below with the video's ID (the letters after "v=" or after "youtu.be/"),
+   or paste the whole link in place of everything after the word "video".
+3. Write your reflection below the video.
+-->
+
+{{< video https://www.youtube.com/watch?v=REPLACE_ME >}}
+
+## My take
+
+[Write a few paragraphs about the video: what it shows, why it matters for music teachers, and questions for viewers.]
+
+## Questions for viewers
+
+1. [Question]
+2. [Question]

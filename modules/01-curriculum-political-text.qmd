@@ -1,0 +1,156 @@
+---
+title: "Module 1: Understanding Curriculum as a Political Text"
+subtitle: "Whose music counts as school knowledge, and who decides?"
+description: "Curriculum theory for music teachers: Apple, Popkewitz, Pinar, Bernstein, Giroux, Burns and others."
+categories: [curriculum theory, politics, sociology of knowledge]
+---
+
+## Overview
+
+Every music curriculum is a set of choices. Someone decided that a choir sings this repertoire and not that one, that band is "core" and beat-making is "extracurricular," that Western staff notation is *the* literacy, and that a concert is what success looks like. Curriculum theorists argue that these choices are never neutral. They carry values, histories, and relations of power.
+
+Pinar, Reynolds, Slattery, and Taubman (1995) describe a whole tradition of scholarship that reads curriculum *as political text*: a place where questions of class, race, gender, nation and ideology are fought over. This module invites music teachers to read their own curricula, standards, method books, and festival lists in that way, and then to ask what they might write differently.
+
+### Guiding questions
+
+- Whose music, whose ways of knowing, and whose bodies are centred in the music curriculum I inherited?
+- How do school structures (schedules, ensembles, assessments, festivals) shape what counts as "real" music learning?
+- How does curriculum shape not only what students learn, but who they are expected to become?
+- What room do I have, as a teacher, to rewrite the curriculum?
+
+### Learning outcomes
+
+By the end of this module, participants will be able to:
+
+1. Explain several ways that curriculum theorists understand curriculum as political.
+2. Analyse a music curriculum document, standard, or repertoire list for its assumptions about knowledge, students, and value.
+3. Use autobiographical inquiry (*currere*) to examine their own musical schooling.
+4. Design a curricular change that widens whose music and knowledge count.
+
+## Key ideas and thinkers
+
+### Michael W. Apple: ideology, hegemony and "official knowledge"
+
+Apple asks a deceptively simple question: *whose knowledge is of most worth?* In *Ideology and Curriculum* (first published 1979; 4th ed. 2019) he draws on Gramsci's idea of **hegemony** to argue that schools help make the values of dominant groups feel like common sense. The selection and organisation of school knowledge is tied to wider economic and cultural power. In *Official Knowledge* (2014) he traces how some knowledge becomes "official," for example through textbooks, standards and testing, while other knowledge is marginalised.
+
+Apple also distinguishes the formal curriculum from the **hidden curriculum**: the norms and dispositions students learn through the everyday routines of schooling.
+
+**For music teachers:** Think about the repertoire on state festival lists, what counts as "serious" music, or why large ensembles dominate secondary music. Which groups' music is official, and which appears only during a heritage month?
+
+### Thomas S. Popkewitz: the "reason" of schooling and making kinds of people
+
+Popkewitz, drawing on Foucault and historical analysis, looks less at *who* holds power and more at *how* systems of reason in schooling produce categories of people. In *Cosmopolitanism and the Age of School Reform* (2008) he examines how reform discourses express hopes for a certain kind of enlightened, "cosmopolitan" child, and at the same time generate fears about other children who are cast as lacking or at risk. Those **double gestures** of hope and fear divide students even when reforms aim at inclusion.
+
+**For music teachers:** Notice the categories that organise music education: "talented," "musical," "non-performer," "at-risk," "gifted." Where do these categories come from, and what do they make possible or impossible for students?
+
+### William F. Pinar: *currere* and curriculum as complicated conversation
+
+Pinar helped lead the **reconceptualization** of curriculum studies in the 1970s, moving the field from managing and designing curriculum toward *understanding* it. He returns to the Latin root *currere*, "to run the course," to frame curriculum as lived experience. His method of *currere* moves through four moments: the **regressive** (recalling the past), the **progressive** (imagining the future), the **analytical** (examining the present in light of both), and the **synthetical** (bringing these together into a new understanding of self and situation). In *What Is Curriculum Theory?* (2nd ed., 2012) he describes curriculum as a **complicated conversation** among teachers, students, histories and societies.
+
+With Reynolds, Slattery and Taubman, Pinar also wrote *Understanding Curriculum* (1995), which maps the field into "texts" (political, racial, gendered, autobiographical, aesthetic and more). Its chapter on curriculum as political text gives this module its name.
+
+**For music teachers:** Your own musical biography is curriculum. *Currere* asks you to study it, not as nostalgia, but to see how your schooling shapes what you now treat as normal.
+
+### Basil Bernstein: classification, framing and the pedagogic device
+
+Bernstein offers precise tools for analysing how knowledge is organised and transmitted. In "On the Classification and Framing of Educational Knowledge" (1971) he introduces two concepts:
+
+- **Classification** describes the strength of boundaries *between* categories, for example between subjects, or between "school music" and "everyday music." Strong classification means firm boundaries.
+- **Framing** describes who controls the selection, sequence, pacing and evaluation of knowledge *within* a pedagogic relationship. Strong framing means the teacher controls these; weak framing gives learners more control.
+
+In *Pedagogy, Symbolic Control and Identity* (2000) Bernstein describes the **pedagogic device**, the rules by which knowledge is produced, **recontextualised** into school subjects, and evaluated. He also distinguishes **vertical** discourse (systematic, specialised knowledge) from **horizontal** discourse (everyday, local knowledge).
+
+**For music teachers:** A traditional concert band rehearsal is often strongly classified and strongly framed. A student-led songwriting project may be weakly framed. Neither is automatically better; Bernstein helps us see what each makes available and to whom.
+
+### Henry A. Giroux: critical pedagogy and teachers as intellectuals
+
+Giroux is one of the founders of **critical pedagogy** in North America, building on Freire and the Frankfurt School. He argues that schools are not neutral sites of instruction but **political and cultural spaces** where knowledge, identity and power are produced and contested, and that education is central to democratic public life (Giroux, 2023).
+
+In *Teachers as Intellectuals* (first published 1988; Bloomsbury edition 2024) he argues against reducing teachers to technicians who deliver pre-packaged curricula. Instead, teachers should be **transformative intellectuals**: professionals who question the interests behind school knowledge, make the pedagogical political and the political pedagogical, and help students develop the critical capacities to act as citizens.
+
+**For music teachers:** When a curriculum arrives as a scripted method series, a mandated repertoire list or a test-aligned standard, what space do you have to act as an intellectual and not just a deliverer? How could your ensemble or classroom become a place where students ask questions about music and public life?
+
+### James P. Burns: power, curriculum and embodiment
+
+Burns works with Foucault's ideas of power and **counter-conduct**. In *Power, Curriculum, and Embodiment* (2017) he examines how curriculum governs and shapes bodies, and how curriculum can also be a site of resistance: a form of **counter-conduct** and **counter-politics** against dominant ways of governing people.
+
+**For music teachers:** Music teaching is deeply embodied: posture, breathing, how to stand in a choir, where to look in a rehearsal. What does music curriculum teach bodies to do, and where can students push back?
+
+### Further voices
+
+- **González-Ben** (Ben, 2020) studies how international curricula travel into U.S. schools through a case study of music in the International Baccalaureate (IB) Diploma Programme. The study is a useful bridge between curriculum reform and music education: it asks how an international, standardised music curriculum is taken up in K–12 settings, and what that means for what counts as school music.
+- **Giroux and Freire.** Giroux's critical pedagogy draws directly on Paulo Freire, who is central to [Module 2](02-tradition-and-creativity.qmd).
+- **Music education connections.** Small's idea of *musicking* (1998) shifts attention from musical works to musical activity and relationships. Green (2008) shows what happens when popular musicians' informal learning practices enter the classroom. Kratus (2007) argues that school music risks losing touch with how people make music outside school.
+
+## Into practice
+
+::: {.activity}
+### Activity 1.1: Curriculum autobiography (*currere*)
+**Time:** 45–60 minutes, plus writing outside class. **Works for:** preservice and inservice teachers.
+
+1. **Regressive.** Write about a moment in your own music schooling when you felt your music "counted," and a moment when it did not.
+2. **Progressive.** Imagine one of your future (or current) students describing your classroom ten years from now. What do you hope they say?
+3. **Analytical.** What rules, structures or people shaped the moments you recalled? What is still true in schools today?
+4. **Synthetical.** Write one paragraph: "Because of this, as a teacher I will…"
+
+Share in pairs. Discuss what patterns appear across the group.
+:::
+
+::: {.activity}
+### Activity 1.2: Reading a curriculum document politically
+Choose a document: a state or national music standard, a district scope and sequence, a festival repertoire list, or a widely used method book.
+
+Using Apple's question (*whose knowledge?*), answer:
+
+- Whose music appears? Whose is missing or appears only as an "add-on"?
+- What kind of musician does the document assume students should become?
+- What does it treat as common sense that could be otherwise?
+- Who wrote it, and through what process?
+
+Present findings as a one-page "counter-reading."
+:::
+
+::: {.activity}
+### Activity 1.3: Mapping classification and framing
+Observe (or recall) two different music lessons, for example a large-ensemble rehearsal and a songwriting or general music class.
+
+For each lesson, rate **classification** (how firmly school music is separated from students' everyday music) and **framing** (who controls selection, sequence, pacing and evaluation) as strong or weak. Then discuss: which students benefit most from each arrangement? What would happen if you shifted one dimension?
+:::
+
+::: {.activity}
+### Activity 1.4: Rewrite a unit
+Take one existing unit you teach or have experienced. Rewrite it so that (a) students' own musical knowledge is part of the content, (b) at least one decision about selection or pacing moves to students, and (c) the unit asks one critical question about music and power. Write a short rationale using at least two thinkers from this module.
+:::
+
+## Discussion questions
+
+1. Apple argues that dominant values come to feel like common sense. What is "common sense" in your music program that might be worth questioning?
+2. Popkewitz suggests that reforms that aim to include can also create new categories of exclusion. Can you think of an example in music education (for example, "access" initiatives or talent identification)?
+3. Using Bernstein, is there a case for strong framing in music learning? When, and for whom?
+4. Pinar describes curriculum as a complicated conversation. Who is part of the conversation in your music classroom, and who is not?
+5. Giroux asks teachers to act as intellectuals rather than technicians. Where in your music teaching do you have room to do this, and where are you constrained?
+6. How do the histories of colonialism shape the categories "classical," "world," "folk" and "popular" music in school?
+7. What does your music curriculum teach students' bodies? How could you make room for counter-conduct?
+8. If you could remove one assumption from music education in your context, what would it be, and what would replace it?
+
+## References and further reading
+
+::: {.callout-note collapse="false"}
+## A note on citations
+These references list editions widely available at the time of writing. Check your library for the edition you use and add page numbers when you quote.
+:::
+
+- Apple, M. W. (2014). *Official knowledge: Democratic education in a conservative age* (3rd ed.). Routledge.
+- Apple, M. W. (2019). *Ideology and curriculum* (4th ed.). Routledge. (Original work published 1979)
+- Bernstein, B. (1971). On the classification and framing of educational knowledge. In M. F. D. Young (Ed.), *Knowledge and control: New directions for the sociology of education*. Collier-Macmillan.
+- Bernstein, B. (2000). *Pedagogy, symbolic control and identity: Theory, research, critique* (Rev. ed.). Rowman & Littlefield.
+- Ben, A. G. (2020). *International K-12 music education and curriculum reform in the United States: A case study of music in the International Baccalaureate Diploma Programme* [Doctoral dissertation, University of Wisconsin–Madison].
+- Burns, J. P. (2017). Power, curriculum, and embodiment. In *Power, curriculum, and embodiment: Re-thinking curriculum as counter-conduct and counter-politics* (pp. 1–23). Springer International Publishing.
+- Giroux, H. (2023). Critical pedagogy. In *Handbuch Bildungs- und Erziehungssoziologie* (pp. 717–732). Springer Fachmedien Wiesbaden.
+- Giroux, H. A. (2024). *Teachers as intellectuals: Toward a critical pedagogy of learning*. Bloomsbury Publishing.
+- Green, L. (2008). *Music, informal learning and the school: A new classroom pedagogy*. Ashgate.
+- Kratus, J. (2007). Music education at the tipping point. *Music Educators Journal, 94*(2), 42–48.
+- Pinar, W. F. (2012). *What is curriculum theory?* (2nd ed.). Routledge.
+- Pinar, W. F., Reynolds, W. M., Slattery, P., & Taubman, P. M. (1995). *Understanding curriculum: An introduction to the study of historical and contemporary curriculum discourses*. Peter Lang.
+- Popkewitz, T. S. (2008). *Cosmopolitanism and the age of school reform: Science, education, and making society by making the child*. Routledge.
+- Small, C. (1998). *Musicking: The meanings of performing and listening*. Wesleyan University Press.

@@ -1,0 +1,34 @@
+---
+title: "Courses I Can Teach"
+description: "Course descriptions for university, professional development, and K–12 settings."
+---
+
+<!-- EDIT ME: These are starting points built from the modules on this site. Rename, delete, or add your own. Each course is just a heading plus a few lines. -->
+
+Each course below can be offered as a semester course, a short professional development series, or a workshop. Contact me to discuss adapting a course for your program.
+
+## Curriculum, Politics, and Music Education
+**Level:** Undergraduate / graduate · **Draws on:** [Module 1](modules/01-curriculum-political-text.qmd)
+
+An introduction to curriculum theory for music educators. Students examine whose knowledge becomes school music through the work of Apple, Popkewitz, Pinar, Bernstein and others, analyse standards and repertoire lists, and use autobiographical inquiry to design more just music curricula.
+
+## Creativity, Tradition, and the Open Music Classroom
+**Level:** Undergraduate methods / inservice PD · **Draws on:** [Module 2](modules/02-tradition-and-creativity.qmd)
+
+A practice-based course in composition, improvisation, arranging and remix, framed by Allsup's open philosophy of music education, culturally sustaining pedagogies, Muhammad's Culturally and Historically Responsive framework, Freire, and Vygotsky.
+
+## Inclusive Music Education: Disability, Access, and Design
+**Level:** Undergraduate / graduate / inservice PD · **Draws on:** [Module 3](modules/03-disability-inclusion.qmd)
+
+Combines critical disability studies with Universal Design for Learning and a practical grounding in IDEA, IEPs and 504 plans. Students design accessible lessons, adaptive instruments, and collaboration plans with special education colleagues.
+
+## Music Literacies for the 21st Century
+**Level:** Undergraduate / graduate · **Draws on:** [Module 4](modules/04-music-literacies.qmd)
+
+Reframes music literacy through multiliteracies and critical literacy. Students explore multiple notation systems, multimodal and digital music-making, and critical analysis of musical texts.
+
+## General Music Methods
+**Level:** Undergraduate · [Add description]
+
+## [Your next course]
+[Add a short description.]
