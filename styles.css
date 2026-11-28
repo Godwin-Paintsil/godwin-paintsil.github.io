@@ -6,3 +6,7 @@
 .module-card h3 { margin-top: 0; font-size: 1.15rem; }
 .module-card a { text-decoration: none; }
 .activity { border-left: 4px solid #6a3d9a; padding: .4rem 1rem; margin: 1rem 0; background: rgba(106,61,154,.06); }
+
+/* Vertical (9:16) YouTube embeds for Short Takes */
+.short-embed { max-width: 360px; margin: 1rem auto 1.5rem; }
+.short-embed iframe { width: 100%; aspect-ratio: 9 / 16; height: auto; border: 0; border-radius: 12px; }

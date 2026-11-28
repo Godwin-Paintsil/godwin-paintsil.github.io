@@ -1,0 +1,32 @@
+---
+title: "Convos about Music Education: Welcome"
+description: "Episode 1. What this series is for, and the questions we will keep asking."
+author: "Godwin Paintsil"
+date: "2026-11-28"
+categories: [short-take, video]
+image: thumbnail.jpg
+---
+
+::: {.short-embed}
+<iframe src="https://www.youtube.com/embed/F9OCtEg2hac" title="Convos about Music Education: Welcome" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+:::
+
+Welcome to the first short take. This series is a space to talk about how we teach, learn and experience music making in the classroom, and about the things we usually do not stop to think about.
+
+## Questions we will keep asking
+
+- Who gets to decide what counts as musical knowledge?
+- Whose music is valued in the classroom, and whose music is left at the margins?
+- How do curriculum, pedagogy and institutions shape the way we understand music, music teachers, music students and music making itself?
+
+We will come at these through postcolonial and anticolonial theory, decolonial thought, critical curriculum studies, critical pedagogy and disability studies.
+
+New episodes go up on [my YouTube channel](https://www.youtube.com/channel/UCUQOWJLjy6BICSUOnmiUHSQ). Subscribe to catch the next one.
+
+::: {.callout-note collapse="true"}
+## Transcript
+
+Hey, hello. Welcome to Convos about Music Education. My name is Godwin, and I'm using this space for us to talk about how we teach, how we learn, and how we experience music making in the classroom. Also, we'll talk about some of the things that we usually do not think about in our music classroom. For example, who gets to decide what counts as musical knowledge? Whose music is valued in the classroom? Whose music is left at the margins? How do our curriculum, pedagogy, and institution shape the way we understand music? The music teacher, the music student, and music making itself. Also through postcolonial lens, anticolonial theory, decolonial thoughts, critical curriculum studies, critical pedagogy and disability studies.
+
+I want us to explore the politics of music education and also the way power, culture and identity shape the way we teach and learn music making in the classroom. And so if you're a student, if you're a teacher, if you're a researcher, or even if you are someone who is curious about music education and its role in the classroom or even in our society, then this space is for you. So like, share, subscribe so that we have these convos anytime they're on. Tell a friend to tell a friend. You're going to have a very cool conversation. I hope to see you in my next episode. Stay positive and be safe. Peace.
+:::
