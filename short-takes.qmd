@@ -1,0 +1,19 @@
+---
+title: "Short Takes"
+description: "Informal, short videos on theories, philosophies and readings in music education."
+listing:
+  contents: blog/posts
+  include:
+    categories: "short-take"
+  sort: "date desc"
+  type: grid
+  image-height: 260px
+  categories: false
+  fields: [image, date, title, description]
+page-layout: full
+title-block-banner: true
+---
+
+**Convos about Music Education** is an informal series. In each short take I share an idea from a theory, philosophy or reading that has caught my attention, and what I think it means for how we teach and learn music.
+
+The videos also live on [YouTube](https://www.youtube.com/). Each one has a page here with the transcript and a few questions to think with.

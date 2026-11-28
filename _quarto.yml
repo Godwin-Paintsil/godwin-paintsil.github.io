@@ -27,6 +27,8 @@ website:
             href: modules/04-music-literacies.qmd
       - text: Blog & Videos
         href: blog/index.qmd
+      - text: Short Takes
+        href: short-takes.qmd
       - text: Courses
         href: courses.qmd
       - text: Portfolio
