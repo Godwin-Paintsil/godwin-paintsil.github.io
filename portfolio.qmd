@@ -14,7 +14,7 @@ description: "About me, teaching philosophy, research, and selected work."
 
 Music educator, teacher educator, and Ph.D. candidate in Music Education at the University of Iowa. I taught music in Ghanaian secondary schools and now work in teacher education, where I help future teachers start from what learners already know and do, ask whose knowledge counts, and build music-making that has a real place for every learner.
 
-**Research interests:** Music education curriculum and the politics of musical knowledge; critical and decolonial curriculum studies; disability studies and inclusive music education; general music pedagogy; community-engaged music-making.
+**Research interests:** My research examines the politics of including and excluding musical bodies and knowledge in music education. I ask which musical knowledges are recognized as legitimate and whose bodies are imagined as belonging in music-making spaces. Drawing on decolonial, anticolonial, and postcolonial theory; critical curriculum theory; critical race theory; critical pedagogy; and disability studies, I use qualitative methods, including narrative inquiry and discourse analysis, to examine how colonial histories, racism, and ableism shape curriculum, pedagogy, and policy.
 
 <!-- To link your CV: put cv.pdf in the files/ folder and remove the comment marks around the next line. -->
 <!-- [Download my CV (PDF)](files/cv.pdf) -->
