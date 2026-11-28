@@ -35,14 +35,14 @@ website:
         href: portfolio.qmd
     right:
       - icon: youtube
-        href: https://www.youtube.com/        # replace with your channel link
+        href: https://www.youtube.com/channel/UCUQOWJLjy6BICSUOnmiUHSQ
         aria-label: YouTube
       - icon: envelope
         href: mailto:you@example.com          # replace with your email
         aria-label: Email
   page-footer:
     left: "Content licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt with attribution. [License](/LICENSE.md)"
-    right: "Built with [Quarto](https://quarto.org)."
+    right: "[YouTube: Convos about Music Education](https://www.youtube.com/channel/UCUQOWJLjy6BICSUOnmiUHSQ) · Built with [Quarto](https://quarto.org)."
 
 format:
   html:
