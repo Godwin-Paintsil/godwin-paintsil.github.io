@@ -1,0 +1,241 @@
+---
+title: "Sounding Ghana: Music-Making, African Indigenous Knowledge, and Questions of Authenticity"
+subtitle: "Proposed course · Full semester syllabus (15 weeks)"
+description: "A world music-making course centred on Ghanaian musical arts, combining listening, ensemble performance, and critical inquiry into authenticity, tradition and culture, grounded in Meki Nzewi's five-volume *A Contemporary Study of Musical Arts* and the work of other African scholars."
+categories: [proposed course, Ghanaian music, African musical arts, world music, authenticity]
+---
+
+::: {.callout-note}
+## Status: proposed course
+This syllabus is a proposal and a working draft. It can run as a semester course for undergraduate music majors, education majors, or general-education students, and can be shortened into a professional development series. Readings marked *(selections)* are assigned in excerpts chosen for the group. A downloadable copy of this syllabus is available: [Download the syllabus (.docx)](../files/sounding-ghana-syllabus.docx).
+:::
+
+**Instructor:** Godwin Paintsil · **Format:** 15 weeks, two 75-minute sessions per week (one *circle* session for performance, one *seminar* session for listening and discussion) · **Prerequisites:** none. No prior drumming, singing or music-reading experience is needed.
+
+## Course description
+
+This course is an invitation into Ghanaian music-making as a living, thinking practice. We learn music the way much of it is learned in Ghana: by ear, in a circle, through call and response, with the body and the voice together, and with each other. Alongside performance we listen widely, from children's singing games and Akan court music to Ga *kpanlogo*, Ewe *gahu*, Fante *apatampa*, choral art music, highlife, hiplife and contemporary Afrobeats, and we read African scholars who theorize these practices on their own terms.
+
+The course is organized around three strands that run through every week:
+
+1. **Appreciation and listening:** developing an informed, attentive ear for Ghanaian and wider African musical arts and the contexts that give them meaning.
+2. **Performance:** learning songs, singing games, and ensemble pieces in the circle, and eventually arranging and creating music of our own in dialogue with what we have learned.
+3. **Critical inquiry:** asking hard questions about **authenticity, tradition and culture**. What does it mean to perform "Ghanaian music" in a university classroom far from Ghana? Who decides what counts as traditional? What is gained and lost when music travels, is recorded, notated, taught in school, or sold as "world music"?
+
+The intellectual anchor of the course is **Meki Nzewi**'s five-volume *A Contemporary Study of Musical Arts* and his account of the *musical arts* as an integrated practice of music, dance, drama and the visual arts that serves human and community well-being. We read Nzewi alongside J. H. Kwabena Nketia, Kofi Agawu, Willie Anku, Akosua Obuo Addo, Mary Dzansi-McPalm, James Flolu, Kwasi Ampene, George Dor, Kwame Gyekye and others, and in conversation with Christopher Small's idea of *musicking*. Agawu's critiques of how African music has been represented keep our own course honest: we will treat our performances not as authentic copies but as respectful, reflexive acts of learning.
+
+## Learning objectives
+
+By the end of the course, students will be able to:
+
+1. **Perform** a repertoire of Ghanaian children's songs and singing games and at least three ensemble traditions (apatampa, kpanlogo and gahu), holding a part against a bell timeline and responding to calls and signals.
+2. **Listen and describe** Ghanaian musical practices using concepts drawn from African scholarship, including timeline, call and response, cyclic and layered structure, speech-tone and melody, and the integration of music, movement and drama.
+3. **Explain** how specific practices function in social life: in play, recreation, ceremony, worship, healing, politics and the popular music industry.
+4. **Analyse** debates about authenticity, tradition, representation and cultural ownership, using African scholars' own critiques and the students' experiences in the course.
+5. **Create** an arrangement, new piece or teaching sequence that grows from a Ghanaian practice, and justify its choices ethically and musically.
+6. **Reflect** on their own position as learners and performers of music from a culture that may or may not be their own, and on what responsibilities that brings.
+
+## How we work: the circle and the seminar
+
+- **The circle.** Each week begins on our feet. We learn by ear and by imitation, with the instructor, guest culture bearers and eventually each other leading. Notation and recordings are offered as *support*, not as the first step. Everyone has a part, and parts rotate.
+- **The seminar.** In the second session we listen closely, discuss the readings, and bring them back to what happened in the circle. Discussions are problem-posing (Freire): questions are open, and the instructor is a learner too.
+- **Culture bearers.** Where possible, Ghanaian musicians and dancers from the local community or the university visit as paid guest teachers. Their knowledge is treated as expertise, not illustration.
+- **Respect for sacred and restricted repertoire.** We do not perform music that belongs to restricted ritual, shrine, or royal contexts. We may listen to and discuss such music where sources make it publicly available, and we talk about why some music is not ours to perform.
+
+## Core texts: Nzewi's *A Contemporary Study of Musical Arts*
+
+The backbone of the course is the five-volume series by Meki Nzewi and Odyke Nzewi, *A Contemporary Study of Musical Arts: Informed by African Indigenous Knowledge Systems* (Centre for Indigenous Instrumental African Music and Dance [Ciimda], 2007). Written as graduated teaching texts from an African indigenous knowledge base, the volumes move from foundations to advanced theory, essays and concert repertoire. We read from every volume, and the course follows the series' own growth image:
+
+| Volume | Title | How we use it |
+|---|---|---|
+| 1 | *The root: Foundation* | Foundations of musical arts thinking, music and society, and appreciation (Unit 1) |
+| 2 | *The stem: Growth* | Modules on musical structure and form, appreciation, instruments, music and society, research, musical arts theatre, school songs and performance (Units 1 to 4). Volume 2 is available [open access through OAPEN](https://library.oapen.org/bitstream/20.500.12657/112581/1/9781920051631.pdf). |
+| 3 | *The foliage: Consolidation* | Advanced study, including African musical arts and historical process (Unit 3) |
+| 4 | *Illuminations, reflections and explorations* | Essays on philosophy, the indigenous concept of drama, contemporary musical arts and dance education, and music and health (Units 3 and 4) |
+| 5 | *Theory and practice of modern African classical drum music* (Book 1, *Concert drum solos and drummistic piano solos*; Book 2, *Concert duos*; Book 3, *Intercultural concert ensembles*) | Modern African concert music built on indigenous drum thinking, studied and performed in excerpts (Units 3 and 4) |
+
+Students keep a running *Nzewi notebook* across the semester, tracking one idea from each volume and how it showed up in the circle.
+
+## Weekly schedule
+
+Each week lists **readings**, **listening**, the **circle** (performance) focus, and the **critical question** for seminar. Readings are short and assigned in selections; listening links are posted on the course site. Recordings named as artists or genres will be chosen from library databases and published commercial or archival sources.
+
+### Unit 1 · Entering the circle (Weeks 1–3)
+
+#### Week 1 · Music as something we do together
+- **Read:** Small (1998), *Musicking*, Prelude; Nzewi & Nzewi (2007), Vol. 1, *The root: Foundation* (introductory selections); Nketia (1974), *The Music of Africa* (selections on music in social life).
+- **Listen:** Ghanaian children's singing games; recreational drumming recorded in community settings.
+- **Circle:** Name and rhythm games; *Obwisana* (Akan stone-passing song); call and response basics; the body as instrument.
+- **Critical question:** Is "music" a thing, or an activity? What changes in how we learn when we start from doing rather than from works?
+
+#### Week 2 · Children's musical cultures in Ghana
+- **Read:** Addo (1997), "Children's idiomatic expressions of cultural knowledge"; Dzansi-McPalm (2004), *Children's playground music as cultural expressions in Ghanaian schools* (selections); Nzewi & Nzewi (2007), Vol. 2, Module 207, "School songs technique".
+- **Listen:** Playground songs and clapping games; compare with versions circulating in North American songbooks.
+- **Circle:** *Pempamsie*, *Obwisana* in canon with movement; children's clapping and stepping games; students teach one game they learned in childhood.
+- **Critical question:** Songs such as "Kye Kye Kule" circulate widely in Western classrooms labelled "from Ghana". What do we know about where a song comes from, and what happens when the label stands in for the knowledge?
+
+#### Week 3 · Nzewi and the musical arts
+- **Read:** Nzewi & Nzewi (2007), Vol. 1, *The root: Foundation* (selections on music and society and on music appreciation); Nzewi (2003), "Acquiring knowledge of the musical arts in traditional society", in Herbst, Nzewi & Agawu (Eds.), *Musical arts in Africa*. Optional: Nzewi (1997), *African music: Theoretical content and creative continuum* (selections).
+- **Listen:** Performances in which song, dance and drama cannot be separated.
+- **Circle:** Introducing the bell (*dawuro*, *gankogui*) and rattles (*axatse*); keeping a timeline while singing and moving.
+- **Critical question:** Nzewi writes of the *musical arts* rather than "music". What does Western music education leave out when it separates sound from dance, drama and community purpose?
+
+### Unit 2 · Time, structure and ensemble (Weeks 4–7)
+
+#### Week 4 · Apatampa: Fante recreational music
+- **Read:** Nzewi & Nzewi (2007), Vol. 2, Module 203, "Music instruments", and Module 208, "Performance"; Nketia (1963), *Drumming in Akan communities of Ghana* (selections); Gyekye (1996), *African cultural values* (selections on community and the individual).
+- **Listen:** Fante recreational ensembles and *adzewa* or *asafo* recordings for comparison.
+- **Circle:** Apatampa songs, bell and supporting parts, dance steps; leading and answering.
+- **Critical question:** Gyekye describes a person as both individual and communal. How does an ensemble embody that balance? What does it mean to "lose yourself" in a part?
+
+#### Week 5 · How African rhythm works, and who gets to say
+- **Read:** Nzewi & Nzewi (2007), Vol. 2, Module 201, "Musical structure and form"; Anku (2000), "Circles and time: A theory of structural organization of rhythm in African music"; Agawu (2003), *Representing African music*, chapter "The invention of 'African rhythm'".
+- **Listen:** Bell timelines across Ewe, Ga and Akan ensembles; Anku's examples.
+- **Circle:** The 12-pulse bell pattern in different orientations; feeling the dance beat against the bell; introducing kpanlogo parts.
+- **Critical question:** Agawu argues that scholars invented an exotic "African rhythm". Anku and Nzewi offer theory from inside the practice. How should we talk about rhythm without exoticizing it?
+
+#### Week 6 · Kpanlogo: a "new" tradition from Accra
+- **Read:** Younge (2011), *Music and dance traditions of Ghana* (selections on Ga music and kpanlogo); Hobsbawm & Ranger (Eds.) (1983), *The invention of tradition*, Introduction.
+- **Listen:** Kpanlogo in community performance and on stage; recordings of the Ghana Dance Ensemble and contemporary Accra groups.
+- **Circle:** Kpanlogo bell, rattle, supporting and lead drums; songs; basic dance; call signals.
+- **Critical question:** Kpanlogo emerged among Ga youth in Accra in the years around independence and is now taught as "traditional". When does something new become a tradition? Who benefits from calling a practice old?
+
+#### Week 7 · Gahu: a tradition that travelled · Midterm sharing
+- **Read:** Nzewi & Nzewi (2007), Vol. 2, Module 206, "Musical arts theatre"; Locke (1998), *Drum Gahu: An introduction to African rhythm* (selections); Younge (2011) (selections on Ewe music).
+- **Listen:** Gahu by Ewe groups in Ghana and by university ensembles abroad.
+- **Circle:** Gahu bell, rattle, supporting drums and dance; ensemble run-throughs.
+- **Assessment:** *Midterm circle sharing* (see Assessments).
+- **Critical question:** Gahu came to the Ewe from neighbours to the east and was reshaped in Ghana; it then travelled into Western universities. Which of its versions is authentic, and is that the right question?
+
+### Unit 3 · Tradition in motion (Weeks 8–11)
+
+#### Week 8 · Song, poetry and the creative process
+- **Read:** Nzewi & Nzewi (2007), Vol. 2, Module 202, "Factors of music appreciation"; Ampene (2005), *Female song tradition and the Akan of Ghana: The creative process in Nnwonkoro* (selections); Nketia (1963), *Folk songs of Ghana* (selections).
+- **Listen:** *Nnwonkoro*; Koo Nimo and palm-wine guitar.
+- **Circle:** Akan song with speech-tone awareness; improvising responses within a form.
+- **Critical question:** Ampene shows women composing within tradition. Where is the line between keeping a tradition and creating within it? Is that line the same for insiders and outsiders?
+
+#### Week 9 · Art music, nationhood and Sankofa
+- **Read:** Nzewi & Nzewi (2007), Vol. 3, *The foliage: Consolidation* (selections on African musical arts and historical process); Nzewi & Nzewi (2007), Vol. 5, Book 1, *Concert drum solos and drummistic piano solos* (introduction and one score); Dor (2005), "Uses of indigenous music genres in Ghanaian choral art music: Perspectives from the works of Amu, Blege, and Dor"; Agawu (2016), *The African imagination in music* (selections).
+- **Listen:** Ephraim Amu, *Yɛn Ara Asase Ni*; choral works by Ghanaian composers; the Pan African Orchestra, *Opus 1*; a concert drum solo from Nzewi's Vol. 5.
+- **Circle:** Learning a Ghanaian choral piece by ear; adding a bell and drums to a choral texture; reading through a short excerpt of a Nzewi concert drum piece.
+- **Critical question:** Amu and later composers fused indigenous idioms with Western forms; Nzewi builds a modern *African classical* concert music from indigenous drum thinking. Are these less "authentic" than village practice, or the clearest examples of a living tradition?
+
+#### Week 10 · Highlife, hiplife and Afrobeats
+- **Read:** Nzewi & Nzewi (2007), Vol. 2, Module 204, "Music and society"; Collins (1996), *E. T. Mensah: King of highlife* (selections); Shipley (2013), *Living the hiplife* (selections).
+- **Listen:** E. T. Mensah and the Tempos; Nana Ampadu and the African Brothers; Ebo Taylor; Reggie Rockstone; Sarkodie; Black Sherif.
+- **Circle:** The highlife guitar and bell feel; arranging a playground song from Week 2 in a highlife or Afrobeats groove.
+- **Critical question:** Popular music is often left out of "traditional music" courses. What does a course lose if Ghana's music stops at the village, and what does it lose if tradition is treated as old-fashioned?
+
+#### Week 11 · Music, healing, well-being and disability
+- **Read:** Nzewi & Nzewi (2007), Vol. 4, *Illuminations, reflections and explorations* (selected essays on music and health); Nzewi (2002), "Backcloth to music and healing in traditional African society"; Ramose (1999), *African philosophy through Ubuntu* (selections); Paintsil (2026), "What the silence says: Advocating for disability studies in Ghanaian music education".
+- **Listen:** Music in contexts of care, mourning and communal support (public recordings only).
+- **Circle:** Designing the circle so every body has a full part: seated and standing options, alternative instruments, visual and tactile cues (see Accessibility).
+- **Critical question:** If music serves the well-being of the community, who is the community? How do Ghanaian and Western music classrooms include or exclude disabled musicians?
+
+### Unit 4 · Authenticity, representation and the classroom (Weeks 12–15)
+
+#### Week 12 · Who represents African music?
+- **Read:** Nzewi & Nzewi (2007), Vol. 4 (selected essays on philosophical illuminations and the indigenous concept of drama); Agawu (2003), *Representing African music* (selections); wa Thiong'o (1986), *Decolonising the mind* (selections); Feld (2000), "A sweet lullaby for world music".
+- **Listen:** Deep Forest, "Sweet Lullaby", and the recording it samples; a "world music" playlist from a streaming service, analysed critically.
+- **Circle:** Student-led review of all ensemble pieces; final project groups begin rehearsing.
+- **Critical question:** Who profits, who is credited, and who is silenced when African music circulates globally? What are our own responsibilities when we record or share our performances?
+
+#### Week 13 · World music ensembles and music education
+- **Read:** Nzewi & Nzewi (2007), Vol. 5, Book 3, *Intercultural concert ensembles* (introduction and one score); Solís (Ed.) (2004), *Performing ethnomusicology: Teaching and representation in world music ensembles* (selections); Schippers (2010), *Facing the music: Shaping music education from a global perspective* (selections); Campbell (2004), *Teaching music globally* (selections).
+- **Listen:** University world music ensembles in concert; compare programme notes and framing.
+- **Circle:** Sight-reading and learning by ear an excerpt from Nzewi's intercultural ensemble repertoire; final project workshops with peer feedback.
+- **Critical question:** Schippers describes authenticity in teaching as a continuum rather than a single standard, and Nzewi composes for intercultural ensembles on African terms. Where does this course sit on that continuum, and where should it?
+
+#### Week 14 · Decolonising music education in Ghana and beyond
+- **Read:** Nzewi & Nzewi (2007), Vol. 4 (selected essays on contemporary musical arts and dance education); Nzewi & Nzewi (2007), Vol. 2, Module 205, "Research project" (as a guide for the final project rationale); Flolu (1993), "A dilemma for music education in Ghana"; Nzewi (1999), "Strategies for music education in Africa: Towards a meaningful progression from tradition to modern".
+- **Listen:** Students' own playlists of music from their communities.
+- **Circle:** Dress rehearsal for the final sharing.
+- **Critical question:** Ghanaian school music has often privileged Western notation and repertoire. What would a music curriculum built on Ghanaian musical knowledge look like, in Ghana and in your own context?
+
+#### Week 15 · Final circle sharing and reflection
+- **Circle:** Public or community *final circle sharing* of ensemble pieces and student projects, ideally with guest culture bearers and a shared meal.
+- **Seminar:** Closing circle: what did we learn, what do we owe, and what will we carry forward?
+
+## Assessments
+
+| Assessment | Weight | Description |
+|---|---|---|
+| Circle participation and learning contract | 20% | Weekly presence and contribution in the circle, judged against a personal learning contract each student writes in Week 1 and revisits at midterm. Participation can take many forms (playing, singing, dancing, leading, documenting, supporting). |
+| Listening journal and Nzewi notebook | 20% | Ten short entries (written, audio, video, drawing or sketch-notes) responding to the week's listening and reading. Each entry connects one musical detail to one idea from an African scholar, and across the semester the notebook tracks at least one idea from each of Nzewi's five volumes. |
+| Midterm circle sharing (Week 7) | 15% | Small-group performance of a playground song and one ensemble piece, followed by a short spoken or written reflection on what was hard to learn and why. |
+| Critical inquiry project | 20% | A case study of an authenticity or representation question (for example: a song's journey into Western songbooks; a sampled recording; a university ensemble's programme; a festival). Format choice: essay (1,500–2,000 words), podcast episode, video essay, or annotated digital exhibit. |
+| Final creative or teaching project (Week 15) | 25% | In groups, create an arrangement, a new piece, or a teaching sequence that grows from a Ghanaian practice studied in class, present it at the final sharing, and submit a short rationale explaining its musical choices, sources, and ethical decisions (credit, permission, sacred material, who is represented). |
+
+Assessment is **criterion-referenced and growth-oriented**. Students are not graded on prior drumming or dance experience. Rubrics are shared in advance and co-revised with students after Week 3. Instructors who use labor-based or contract grading can convert the table above into a contract.
+
+## Accessibility and inclusion
+
+This course is designed from the start using **Universal Design for Learning** (CAST, 2024) and the commitments of **critical disability studies**: access is a shared responsibility of the course, not a favour granted to individuals. Students do not need to disclose a disability to use any of the options below. Students with accommodation letters are welcome to meet early to plan together.
+
+- **Many ways in.** Every piece is taught by ear, and also supported by a slowed recording, a video, box or pulse notation, and a verbal mnemonic. Students choose what helps.
+- **Many ways to take part.** Any part can be played seated or standing; dance can be done with upper body or hands only; parts can be adapted to one hand, lighter instruments, or electronic pads. Leading, documenting and conducting signals count as full participation.
+- **Sound and sensory load.** Drumming is loud. Earplugs are always available, a quieter space is available for breaks, and a "low volume" version of each piece is rehearsed. Students who are Deaf or hard of hearing can follow visual cues and vibration through the floor or drum; leaders use visible signals as well as drum calls.
+- **Materials.** All recordings are captioned or come with transcripts where they include speech or lyrics; readings are provided in accessible digital formats; slides and handouts are screen-reader friendly. Twi, Ga and Ewe song texts are given with translations and pronunciation guides.
+- **Flexible assessment.** Every major assessment has more than one format (see above), and deadlines for the listening journal are flexible within the unit.
+- **Belonging.** The circle depends on trust. We agree community guidelines in Week 1, including how we give correction, how we respond to mistakes, and how we talk about cultures that are not our own. Students of Ghanaian and African heritage are never expected to act as spokespeople, and are welcome to share as much or as little as they choose.
+
+## Materials
+
+- Nzewi & Nzewi (2007), *A contemporary study of musical arts*, Volumes 1–5. Volume 2 is open access; the other volumes are placed on library reserve, with assigned selections in the course reader.
+- Course reader of selections (provided digitally through the library).
+- Instruments provided by the course: bells (*dawuro*, *gankogui*), rattles (*axatse*), kpanlogo drums, supporting drums, and substitutes (buckets, frame drums, body percussion) so that no one is waiting for an instrument.
+- Comfortable clothes and footwear for movement.
+
+## Readings and references
+
+All works listed below have been checked against library and publisher records. Most longer works are assigned in short selections.
+
+### Ghanaian and African scholarship
+
+- Addo, A. O. (1997). Children's idiomatic expressions of cultural knowledge. *International Journal of Music Education, 30*(1), 15–25. <https://doi.org/10.1177/025576149703000103>
+- Agawu, K. (1995). *African rhythm: A northern Ewe perspective*. Cambridge University Press.
+- Agawu, K. (2003). *Representing African music: Postcolonial notes, queries, positions*. Routledge.
+- Agawu, K. (2016). *The African imagination in music*. Oxford University Press.
+- Ampene, K. (2005). *Female song tradition and the Akan of Ghana: The creative process in Nnwonkoro*. Ashgate.
+- Anku, W. (2000). Circles and time: A theory of structural organization of rhythm in African music. *Music Theory Online, 6*(1). <https://mtosmt.org/issues/mto.00.6.1/mto.00.6.1.anku.html>
+- Dor, G. W. K. (2005). Uses of indigenous music genres in Ghanaian choral art music: Perspectives from the works of Amu, Blege, and Dor. *Ethnomusicology, 49*(3).
+- Dzansi-McPalm, M. P. (2004). *Children's playground music as cultural expressions in Ghanaian schools* [Doctoral dissertation, University of Illinois at Urbana-Champaign].
+- Flolu, E. J. (1993). A dilemma for music education in Ghana. *British Journal of Music Education, 10*(2), 111–121. <https://doi.org/10.1017/S0265051700001571>
+- Gyekye, K. (1996). *African cultural values: An introduction*. Sankofa Publishing.
+- Herbst, A., Nzewi, M., & Agawu, K. (Eds.). (2003). *Musical arts in Africa: Theory, practice and education*. Unisa Press.
+- Nketia, J. H. K. (1963). *Drumming in Akan communities of Ghana*. Thomas Nelson for the University of Ghana.
+- Nketia, J. H. K. (1963). *Folk songs of Ghana*. University of Ghana.
+- Nketia, J. H. K. (1974). *The music of Africa*. W. W. Norton.
+- Nzewi, M. (1997). *African music: Theoretical content and creative continuum. The culture-exponent's definitions*. Institut für Didaktik populärer Musik.
+- Nzewi, M. (1999). Strategies for music education in Africa: Towards a meaningful progression from tradition to modern. *International Journal of Music Education, 33*, 72–87.
+- Nzewi, M. (2002). Backcloth to music and healing in traditional African society. *Voices: A World Forum for Music Therapy, 2*(2). <https://doi.org/10.15845/voices.v2i2.85>
+- Nzewi, M. (2003). Acquiring knowledge of the musical arts in traditional society. In A. Herbst, M. Nzewi, & K. Agawu (Eds.), *Musical arts in Africa: Theory, practice and education*. Unisa Press.
+- Nzewi, M., & Nzewi, O. (2007). *A contemporary study of musical arts: Informed by African indigenous knowledge systems* (Vols. 1–5). Centre for Indigenous Instrumental African Music and Dance (Ciimda).
+    - Vol. 1. *The root: Foundation*.
+    - Vol. 2. *The stem: Growth*. <https://library.oapen.org/bitstream/20.500.12657/112581/1/9781920051631.pdf>
+    - Vol. 3. *The foliage: Consolidation*.
+    - Vol. 4. *Illuminations, reflections and explorations*.
+    - Vol. 5. *Theory and practice of modern African classical drum music*. Book 1, *Concert drum solos and drummistic piano solos*; Book 2, *Concert duos*; Book 3, *Intercultural concert ensembles*.
+- Paintsil, G. (2026). What the silence says: Advocating for disability studies in Ghanaian music education. *Journal of Education and Learning (JEL), 5*(1), 102–115. <https://doi.org/10.51317/jel.v5i1.1162>
+- Ramose, M. B. (1999). *African philosophy through Ubuntu*. Mond Books.
+- wa Thiong'o, N. (1986). *Decolonising the mind: The politics of language in African literature*. James Currey.
+- Younge, P. Y. (2011). *Music and dance traditions of Ghana: History, performance and teaching*. McFarland.
+
+### Ethnomusicology, music education and critical perspectives
+
+- CAST. (2024). *Universal Design for Learning guidelines* (Version 3.0). <https://udlguidelines.cast.org>
+- Campbell, P. S. (2004). *Teaching music globally: Experiencing music, expressing culture*. Oxford University Press.
+- Collins, J. (1996). *E. T. Mensah: King of highlife*. Anansesem Publications.
+- Feld, S. (2000). A sweet lullaby for world music. *Public Culture, 12*(1), 145–171.
+- Freire, P. (2000). *Pedagogy of the oppressed* (30th anniversary ed., M. B. Ramos, Trans.). Continuum. (Original work published 1970)
+- Hobsbawm, E., & Ranger, T. (Eds.). (1983). *The invention of tradition*. Cambridge University Press.
+- Locke, D. (1998). *Drum gahu: An introduction to African rhythm*. White Cliffs Media.
+- Schippers, H. (2010). *Facing the music: Shaping music education from a global perspective*. Oxford University Press.
+- Shipley, J. W. (2013). *Living the hiplife: Celebrity and entrepreneurship in Ghanaian popular music*. Duke University Press.
+- Small, C. (1998). *Musicking: The meanings of performing and listening*. Wesleyan University Press.
+- Solís, T. (Ed.). (2004). *Performing ethnomusicology: Teaching and representation in world music ensembles*. University of California Press.
+
+### Listening (selected)
+
+Children's singing games from Ghana (*Obwisana*, *Pempamsie*); Fante apatampa; Ga kpanlogo; Ewe gahu; Akan *nnwonkoro*; Koo Nimo (palm-wine guitar); Ephraim Amu, *Yɛn Ara Asase Ni*; the Pan African Orchestra, *Opus 1*; E. T. Mensah and the Tempos; Nana Ampadu and the African Brothers; Ebo Taylor; Reggie Rockstone; Sarkodie; Black Sherif; Deep Forest, "Sweet Lullaby" (for critical analysis).
