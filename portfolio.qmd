@@ -12,9 +12,9 @@ description: "About me, teaching philosophy, research, and selected work."
 ::: {.g-col-12 .g-col-md-8}
 ## Godwin Paintsil
 
-[Music educator, teacher educator, and researcher.] [One or two sentences about where you teach and what you care about.]
+Music educator, teacher educator, and Ph.D. candidate in Music Education at the University of Iowa. I taught music in Ghanaian secondary schools and now work in teacher education, where I help future teachers start from what learners already know and do, ask whose knowledge counts, and build music-making that has a real place for every learner.
 
-**Areas:** curriculum theory · creativity and composition · inclusive music education · music literacies
+**Research interests:** Music education curriculum and the politics of musical knowledge; critical and decolonial curriculum studies; disability studies and inclusive music education; general music pedagogy; community-engaged music-making.
 
 <!-- To link your CV: put cv.pdf in the files/ folder and remove the comment marks around the next line. -->
 <!-- [Download my CV (PDF)](files/cv.pdf) -->
@@ -23,17 +23,37 @@ description: "About me, teaching philosophy, research, and selected work."
 
 ## Teaching philosophy
 
-[Write a short statement, 2–4 paragraphs. You might connect to the modules on this site: how you think about curriculum, tradition and creativity, access, and literacy.]
+In Ghana, children learn a great deal of music on playgrounds, in church, at festivals and around drummers before they ever meet it as a school subject. Teaching in Ghanaian secondary schools, I saw classrooms treat that knowledge as something to leave at the door. That experience shapes how I teach: music education should start from what learners already know and do, give students room to ask whose knowledge counts, and give every learner a real place in the music-making. I have carried these beliefs into teacher education at the University of Toronto and the University of Iowa.
+
+### Music-making is something we do together
+
+Christopher Small's idea of *musicking*, Meki Nzewi's writing on African musical arts, Ubuntu, and Kwame Gyekye's account of Akan personhood all frame my classroom as a community where students become musicians with and through each other. My classes make music on the first day. In Music Methods and Materials for the Classroom Teacher at Iowa, elementary education majors sing, move, use body percussion, play ukulele, harmonica and drums, learn Ghanaian playground songs as living practices, and write piggyback songs. Many arrive convinced they are not musical; I want them to leave knowing musicking belongs to them and to the children they will teach. At Toronto, in Principles and Practice of Music Education for Children I, I led preservice teachers through Ghanaian ensemble traditions, including Apatampa, Kpanlongo and Gahu, learned by ear and in a circle.
+
+### Dialogue and students' own musical worlds
+
+Following Paulo Freire, I pose problems rather than deposit knowledge: *Whose music is in this curriculum? Whose is missing, and why?* Randall Allsup's open philosophy of music education, which treats traditions as living practices students can enter, question and remake, sits at the centre of my research on open tradition pedagogy. Culturally sustaining pedagogy completes the picture: students' and communities' musical practices are real knowledge. My preservice teachers write and peer-teach a music lesson and a music-integrated lesson, then teach in a preschool classroom and reflect. At Toronto I used seminars, observations, microteaching and video coaching. The habit I hope they keep is asking of every lesson: whose knowledge does this honour, and whose does it leave out?
+
+### Creativity as making space
+
+I see creativity less as producing something brand new and more as a condition teachers help set up (Tan et al., 2018), distinct from a narrow demand for originality (Smith, 2024). Reworking a playground song or remixing a tradition is creative. Because, as Allsup (2022) asks, creativity cannot ensure criticality on its own, I pair creating with talking: *What does this piece say? Whose voices does it carry?* I want preservice teachers to treat composing, improvising and arranging as an ordinary part of planning.
+
+### Designing for access and belonging
+
+Critical disability studies shows how often music education assumes a "normate" musician, and critical race theory shows how Western, white musical norms pass as neutral. I resist both by designing for access from the start: students can take part by singing, moving, playing, listening, creating or leading, and show learning in more than one way. I ask preservice teachers to plan so every child has a meaningful musical role. Studying how Universal Design for Learning is written into curricula taught me that access has to be practised, not just named.
 
 ## Education
 
-- [Degree, Institution, Year]
-- [Degree, Institution, Year]
+- **Ph.D., Music Education**, University of Iowa, expected June 2027
+  - Dissertation: *Curriculum, Knowledge, and Coloniality: A Foucauldian Discourse Analysis of Ghana's Senior High School Music Curriculum* (working title)
+  - Advisor: Dr. Adam Harry
+- **M.A., Music Education**, University of Toronto, 2024
+- **B.A., Music Education**, University of Education, Winneba, Ghana, 2019
 
 ## Teaching experience
 
 - **Course Instructor**, University of Iowa, Fall 2026. EDTL 3120: Music Methods and Materials for the Classroom Teacher ([course description](courses.qmd#edtl-3120)).
-- **[Role]**, [School or University], [Years].
+- **University of Toronto**: taught in Principles and Practice of Music Education for Children I.
+- **Ghanaian secondary schools**: music teacher.
 
 ## Research and writing
 
