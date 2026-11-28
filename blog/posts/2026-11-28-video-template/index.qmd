@@ -1,7 +1,7 @@
 ---
 title: "Video post template"
 description: "Copy this folder to share a YouTube video with your thoughts."
-author: "[Your Name]"
+author: "Godwin Paintsil"
 date: "2026-11-28"
 categories: [video]
 draft: true   # delete this line to publish the post

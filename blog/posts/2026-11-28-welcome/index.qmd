@@ -1,7 +1,7 @@
 ---
 title: "Welcome: why an open music education?"
 description: "What this site is for, and how you can use it."
-author: "[Your Name]"
+author: "Godwin Paintsil"
 date: "2026-11-28"
 categories: [news, reflection]
 image: banner.svg

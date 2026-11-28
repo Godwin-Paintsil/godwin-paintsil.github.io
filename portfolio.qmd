@@ -7,10 +7,10 @@ description: "About me, teaching philosophy, research, and selected work."
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-4}
-![](images/profile-placeholder.svg){fig-alt="Portrait of [Your Name]" width="100%"}
+![](images/profile-placeholder.svg){fig-alt="Portrait of Godwin Paintsil" width="100%"}
 :::
 ::: {.g-col-12 .g-col-md-8}
-## [Your Name]
+## Godwin Paintsil
 
 [Music educator, teacher educator, and researcher.] [One or two sentences about where you teach and what you care about.]
 
@@ -32,12 +32,14 @@ description: "About me, teaching philosophy, research, and selected work."
 
 ## Teaching experience
 
-- **[Role]**, [School or University], [Years]. [One line on what you taught.]
+- **Course Instructor**, University of Iowa, Fall 2026. EDTL 3120: Music Methods and Materials for the Classroom Teacher ([course description](courses.qmd#edtl-3120)).
 - **[Role]**, [School or University], [Years].
 
 ## Research and writing
 
-- [Author, A. (Year). Title. *Journal*, volume(issue), pages.]
+- Paintsil, G. (2026). What the silence says: Advocating for disability studies in Ghanaian music education. *Journal of Education and Learning (JEL), 5*(1), 102–115.
+- Paintsil, G. (2026). The unheard learner: Adolescent musical identity and student voice in Ghanaian music education. *Editon Consortium Journal of Curriculum and Educational Studies, 7*(1), 57–69.
+- Paintsil, G. (2026). *Double closure and critical openness in music education: Rethinking musical creativity and tradition.*
 - [Conference presentation: Title, Conference, Year.]
 
 ## Projects and performances

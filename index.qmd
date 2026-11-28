@@ -53,4 +53,4 @@ Reflections, video takes, and teaching clips. [See all posts →](blog/index.qmd
 
 ## About this site
 
-This site is built and maintained by **[Your Name]**, music educator and teacher educator. See my [portfolio](portfolio.qmd) and the [courses I teach](courses.qmd).
+This site is built and maintained by **Godwin Paintsil**, music educator and teacher educator. See my [portfolio](portfolio.qmd) and the [courses I teach](courses.qmd).
