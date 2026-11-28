@@ -3,13 +3,14 @@ project:
   output-dir: _site
 
 website:
-  title: "Music Ed Commons"
+  title: "Godwin Paintsil: Teaching, Research & Open Resources"
   description: "Open teaching and learning materials for preservice and inservice music teachers."
   site-url: "https://paintsilgodwin95-glitch.github.io/Music-Ed-Commons/"
   open-graph: true
   search: true
   page-navigation: true
   navbar:
+    title: "Godwin Paintsil"
     left:
       - text: Home
         href: index.qmd

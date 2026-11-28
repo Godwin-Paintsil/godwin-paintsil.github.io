@@ -1,6 +1,6 @@
 ---
-title: "Music Ed Commons"
-subtitle: "Theory and practice for teaching and learning music-making"
+title: "Godwin Paintsil"
+subtitle: "Teaching, Research & Open Resources"
 toc: false
 page-layout: full
 listing:
