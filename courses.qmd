@@ -41,5 +41,12 @@ Combines critical disability studies with Universal Design for Learning and a pr
 
 Reframes music literacy through multiliteracies and critical literacy. Students explore multiple notation systems, multimodal and digital music-making, and critical analysis of musical texts.
 
+## Sounding Ghana: Music-Making, African Indigenous Knowledge, and Questions of Authenticity {#sounding-ghana}
+**Status:** Proposed course · **Level:** Undergraduate (music, education, or general education) / adaptable for inservice PD · **Draws on:** [Module 2](modules/02-tradition-and-creativity.qmd), [Module 3](modules/03-disability-inclusion.qmd)
+
+A 15-week world music-making course centred on Ghanaian musical arts. Students learn children's singing games and the apatampa, kpanlogo and gahu ensembles by ear and in a circle; listen across Ghanaian music from Akan song and choral art music to highlife, hiplife and Afrobeats; and ask critical questions about authenticity, tradition, culture and representation. The course is grounded in Meki Nzewi's account of the musical arts and the work of African scholars including J. H. Kwabena Nketia, Kofi Agawu, Willie Anku, Akosua Obuo Addo, Mary Dzansi-McPalm and Kwame Gyekye, and is designed with Universal Design for Learning from the start.
+
+**Read the full syllabus:** [Sounding Ghana: proposed syllabus](courses/ghanaian-music-making.qmd) · [Download (.docx)](files/sounding-ghana-syllabus.docx)
+
 ## [Your next course]
 [Add a short description.]
