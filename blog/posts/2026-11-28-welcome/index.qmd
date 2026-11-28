@@ -1,13 +1,13 @@
 ---
-title: "Welcome: why an open music education?"
-description: "What this site is for, and how you can use it."
+title: "Welcome: about this site and these resources"
+description: "Who I am, what you will find here, and how you can use it."
 author: "Godwin Paintsil"
 date: "2026-11-28"
 categories: [news, reflection]
 image: banner.svg
 ---
 
-Welcome! This site gathers open teaching and learning materials for preservice and inservice music teachers. It is organised around four modules:
+Welcome! I'm Godwin Paintsil, a music teacher educator and researcher. This site brings together my [teaching](../../../courses.qmd), my [research and portfolio](../../../portfolio.qmd), and free teaching and learning materials for preservice and inservice music teachers. The open resources are organised around four modules:
 
 1. [Curriculum as a political text](../../../modules/01-curriculum-political-text.qmd)
 2. [Tradition and creativity](../../../modules/02-tradition-and-creativity.qmd)
