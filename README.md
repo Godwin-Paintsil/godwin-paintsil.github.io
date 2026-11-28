@@ -1,4 +1,4 @@
-# Open Music Education: site editing guide
+# Music Ed Commons: site editing guide
 
 This folder is a complete website. Every page is a plain text file written in **Markdown** (the `.qmd` files). You edit text, save, and the site rebuilds itself.
 

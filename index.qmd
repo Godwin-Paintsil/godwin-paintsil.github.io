@@ -1,5 +1,5 @@
 ---
-title: "Open Music Education"
+title: "Music Ed Commons"
 subtitle: "Theory and practice for teaching and learning music-making"
 toc: false
 page-layout: full

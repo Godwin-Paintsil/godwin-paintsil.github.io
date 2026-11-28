@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "Open Music Education"
+  title: "Music Ed Commons"
   description: "Open teaching and learning materials for preservice and inservice music teachers."
   site-url: "https://paintsilgodwin95-glitch.github.io/Music-Ed-Commons/"
   open-graph: true
