@@ -5,18 +5,10 @@ author: "Godwin Paintsil"
 date: "2026-11-28"
 categories: [short-take, video]
 image: thumbnail.jpg
-draft: true   # delete this line once the YouTube link below is filled in
 ---
 
-<!--
-TO PUBLISH
-1. Upload the video to YouTube and copy its ID (the letters after "shorts/", "v=" or "youtu.be/").
-2. Replace REPLACE_ME below with that ID.
-3. Delete the "draft: true" line above.
--->
-
 ::: {.short-embed}
-<iframe src="https://www.youtube.com/embed/REPLACE_ME" title="Convos about Music Education: Welcome" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/F9OCtEg2hac" title="Convos about Music Education: Welcome" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 :::
 
 Welcome to the first short take. This series is a space to talk about how we teach, learn and experience music making in the classroom, and about the things we usually do not stop to think about.
