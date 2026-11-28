@@ -57,9 +57,9 @@ Critical disability studies shows how often music education assumes a "normate" 
 
 ## Publications
 
-- Paintsil, G. (2026). What the silence says: Advocating for disability studies in Ghanaian music education. *Journal of Education and Learning (JEL), 5*(1), 102–115.
-- Paintsil, G. (2026). The unheard learner: Adolescent musical identity and student voice in Ghanaian music education. *Editon Consortium Journal of Curriculum and Educational Studies, 7*(1), 57–69.
-- Paintsil, G. (2026). *Double closure and critical openness in music education: Rethinking musical creativity and tradition.*
+- Paintsil, G. (2026). What the silence says: Advocating for disability studies in Ghanaian music education. *Journal of Education and Learning (JEL), 5*(1), 102–115. <https://doi.org/10.51317/jel.v5i1.1162>
+- Paintsil, G. (2026). The unheard learner: Adolescent musical identity and student voice in Ghanaian music education. *Editon Consortium Journal of Curriculum and Educational Studies, 7*(1), 57–69. <https://doi.org/10.51317/ecjces.v7i1.773>
+- Paintsil, G. (2026). Double closure and critical openness in music education: Rethinking musical creativity and tradition. *Education and Learning, 2*(2), 80–89. <https://doi.org/10.58920/edu0202789>
 ## Conference presentations
 
 - Paintsil, G. (2026, July). *Music curriculum reform without rupture: The persistence of colonial epistemic authority in music education* [Paper presentation]. International Society for Music Education World Conference, Montreal, Canada.
