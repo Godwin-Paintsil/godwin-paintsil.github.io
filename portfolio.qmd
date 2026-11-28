@@ -7,7 +7,7 @@ description: "About me, teaching philosophy, research, and selected work."
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-4}
-![](images/profile-placeholder.svg){fig-alt="Portrait of Godwin Paintsil" width="100%"}
+![](images/profile.jpg){fig-alt="Godwin Paintsil smiling, seated in an armchair, wearing a patterned shirt" width="100%"}
 :::
 ::: {.g-col-12 .g-col-md-8}
 ## Godwin Paintsil
@@ -83,6 +83,20 @@ Critical disability studies shows how often music education assumes a "normate" 
 - Paintsil, G. (2025, May). *Music-making for youth in conflict with the law: Successful and not so successful activities at the Linn County Juvenile Detention Center in Iowa, USA* [Paper presentation]. Mountain Lake Colloquium, Pembroke, VA.
 - Paintsil, G. (2025, April). *From playground to classroom: Embracing informal music making in Ghanaian music education* [Paper presentation]. Research in Music Education Conference.
 - Paintsil, G. (2024, October). *Colonial residues in contemporary Ghanaian music-making pedagogy: Moving past the mere inclusion of Ghanaian songs* [Poster presentation]. Big Ten Academic Alliance Music Education Conference, The Ohio State University, Columbus, OH.
+
+## In the classroom and beyond
+
+::: {layout-ncol=3}
+![Leading a group singing session](images/gallery/photo-0138.jpg){.lightbox group="gallery" fig-alt="Godwin standing and gesturing while leading a seated group in singing"}
+
+![Teaching with drums and percussion](images/gallery/photo-9527.jpg){.lightbox group="gallery" fig-alt="Godwin seated with a djembe and cajón, teaching a circle of students holding shakers"}
+
+![Presenting a workshop](images/gallery/photo-1855.jpg){.lightbox group="gallery" fig-alt="Godwin presenting in front of a screen in a seminar room"}
+
+![Discussing research at a poster session](images/gallery/photo-4429.jpg){.lightbox group="gallery" fig-alt="Godwin talking with attendees beside a research poster at a conference"}
+
+![Music and movement in the studio](images/gallery/photo-9535.jpg){.lightbox group="gallery" fig-alt="Students moving and making music across a large studio space"}
+:::
 
 ## Projects and performances
 

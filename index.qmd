@@ -53,4 +53,6 @@ Reflections, video takes, and teaching clips. [See all posts →](blog/index.qmd
 
 ## About this site
 
+![](images/profile.jpg){fig-alt="Godwin Paintsil" width="110px" style="border-radius:50%;float:left;margin:0 1rem .5rem 0;aspect-ratio:1;object-fit:cover"}
+
 This site is built and maintained by **Godwin Paintsil**, music educator and teacher educator. See my [portfolio](portfolio.qmd) and the [courses I teach](courses.qmd).
